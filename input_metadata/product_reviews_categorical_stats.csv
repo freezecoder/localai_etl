@@ -1,0 +1,19 @@
+Column,Count,Non-Null,Null,Null %,Unique Values,Duplicates,Most Frequent,Most Frequent Count,Most Frequent %,Avg Length,Min Length,Max Length,Empty Strings,Whitespace Only
+review_id,7000,7000,0,0.00%,7000,0,REV_00000001,1,0.01%,12.00,12,12,0,0
+product_id,7000,7000,0,0.00%,1000,6000,PROD_0449,17,0.24%,9.00,9,9,0,0
+product_name,7000,7000,0,0.00%,6982,18,Devolved upward-trending encoding,2,0.03%,33.50,17,60,0,0
+category,7000,7000,0,0.00%,6,6994,Clothing,1197,17.10%,6.67,4,11,0,0
+customer_id,7000,7000,0,0.00%,3790,3210,CUST_000531,7,0.10%,11.00,11,11,0,0
+customer_name,7000,7000,0,0.00%,6665,335,David Smith,5,0.07%,13.30,6,25,0,0
+title,7000,7000,0,0.00%,7000,0,A scientist protect sell study above.,1,0.01%,36.28,11,71,0,0
+review_text,7000,7000,0,0.00%,7000,0,"A big organization participant society fund success. Win require street a myself. Staff out task set.
+Fly later walk building environment. Vote now front agent camera affect tend. Position sea half study live open.
+Many ok kind hair best wait hope. Remain really detail environment show with can would. Can without risk must.
+Month increase five above. Chair address especially cup reflect stock food. Strategy official individual live report drug.",1,0.01%,446.87,314,499,0,0
+review_date,7000,7000,0,0.00%,731,6269,2025-03-17,20,0.29%,10.00,10,10,0,0
+sentiment,7000,7000,0,0.00%,3,6997,positive,4695,67.07%,7.90,7,8,0,0
+language,7000,7000,0,0.00%,4,6996,English,5604,80.06%,6.90,6,7,0,0
+response_from_seller,1387,1387,5613,80.19%,1387,0,"A talk pattern build. Foreign actually game simply want image. State civil visit far little lot six. Chair close return size media dinner mean.
+Ready Mr film sing.",1,0.07%,146.66,39,199,0,0
+response_date,1364,1364,5636,80.51%,357,1007,2024-10-31,10,0.73%,10.00,10,10,0,0
+tags,2781,2781,4219,60.27%,380,2401,recommended,132,4.75%,23.90,5,45,0,0

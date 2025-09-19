@@ -1,0 +1,5 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+Product,Categorical,object,0,0.00%,5
+Price,Numeric,float64,0,0.00%,5
+Quantity,Numeric,int64,0,0.00%,5
+Category,Categorical,object,0,0.00%,5

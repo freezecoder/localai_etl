@@ -1,0 +1,9 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+ID,Numeric,int64,0,0.00%,100
+Name,Categorical,object,0,0.00%,100
+Age,Numeric,int64,0,0.00%,100
+Salary,Numeric,float64,0,0.00%,100
+Department,Categorical,object,0,0.00%,100
+Start Date,Categorical,object,0,0.00%,100
+Performance,Categorical,object,0,0.00%,100
+Missing_Field,Categorical,object,16,16.00%,84

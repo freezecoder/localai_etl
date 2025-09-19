@@ -1,0 +1,13 @@
+Metric,Value
+File Name,financial_data.csv
+File Size (bytes),873875
+Rows,4000
+Columns,17
+Separator,"','"
+Data Quality Score,92.33/100
+Memory Usage (bytes),3817163
+Duplicate Rows,0
+Numeric Columns,2
+Categorical Columns,14
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:35:23.995690

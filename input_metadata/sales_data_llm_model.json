@@ -1,0 +1,395 @@
+{
+  "file_info": {
+    "name": "sales_data.csv",
+    "size_bytes": 1369561,
+    "rows": 8000,
+    "columns": 17,
+    "separator": ",",
+    "quality_score": 95.99,
+    "processing_timestamp": "2025-09-19T10:17:52.780702"
+  },
+  "data_structure": {
+    "total_columns": 17,
+    "numeric_columns": 4,
+    "categorical_columns": 12,
+    "datetime_columns": 0,
+    "column_names": [
+      "sale_id",
+      "customer_id",
+      "product_id",
+      "product_name",
+      "category",
+      "quantity",
+      "unit_price",
+      "total_amount",
+      "sale_date",
+      "sale_time",
+      "payment_method",
+      "discount_percent",
+      "sales_rep",
+      "store_location",
+      "region",
+      "is_return",
+      "notes"
+    ],
+    "column_types": {
+      "sale_id": "object",
+      "customer_id": "object",
+      "product_id": "object",
+      "product_name": "object",
+      "category": "object",
+      "quantity": "int64",
+      "unit_price": "float64",
+      "total_amount": "float64",
+      "sale_date": "object",
+      "sale_time": "object",
+      "payment_method": "object",
+      "discount_percent": "float64",
+      "sales_rep": "object",
+      "store_location": "object",
+      "region": "object",
+      "is_return": "bool",
+      "notes": "object"
+    }
+  },
+  "data_quality": {
+    "overall_score": 95.99,
+    "total_nulls": 7641,
+    "duplicate_rows": "0",
+    "memory_usage_bytes": "6613018",
+    "null_percentage": 5.618382352941176
+  },
+  "numeric_insights": {
+    "quantity": {
+      "distribution": {
+        "mean": 2.41725,
+        "median": 2.0,
+        "std": 1.8567669173656023,
+        "range": 9.0,
+        "iqr": 2.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.00075,
+        "outlier_ratio": 0.03225
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": true,
+        "is_high_kurtosis": true
+      }
+    },
+    "unit_price": {
+      "distribution": {
+        "mean": 245.86918875,
+        "median": 96.13,
+        "std": 267.3962657493942,
+        "range": 932.39,
+        "iqr": 349.85
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.36875,
+        "outlier_ratio": 0.00675
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": true,
+        "is_high_kurtosis": false
+      }
+    },
+    "total_amount": {
+      "distribution": {
+        "mean": 567.6810175,
+        "median": 218.62,
+        "std": 961.5132011496305,
+        "range": 14065.05,
+        "iqr": 651.51
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.405625,
+        "outlier_ratio": 0.08375
+      },
+      "characteristics": {
+        "has_negatives": true,
+        "has_zeros": false,
+        "is_skewed": true,
+        "is_high_kurtosis": true
+      }
+    },
+    "discount_percent": {
+      "distribution": {
+        "mean": 4.552375,
+        "median": 0.0,
+        "std": 8.365228418291458,
+        "range": 30.0,
+        "iqr": 5.165
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.2075,
+        "outlier_ratio": 0.173875
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": true,
+        "is_high_kurtosis": false
+      }
+    }
+  },
+  "categorical_insights": {
+    "sale_id": {
+      "distribution": {
+        "unique_count": 8000,
+        "most_frequent": "SALE_00000001",
+        "most_frequent_percentage": 0.0125,
+        "avg_length": 13.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "customer_id": {
+      "distribution": {
+        "unique_count": 3930,
+        "most_frequent": "CUST_001538",
+        "most_frequent_percentage": 0.11857707509881424,
+        "avg_length": 11.0
+      },
+      "data_quality": {
+        "null_percentage": 5.125,
+        "duplicate_ratio": 0.48221343873517786,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "product_id": {
+      "distribution": {
+        "unique_count": 1197,
+        "most_frequent": "PROD_0037",
+        "most_frequent_percentage": 0.1875,
+        "avg_length": 9.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.850375,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "product_name": {
+      "distribution": {
+        "unique_count": 1197,
+        "most_frequent": "Ameliorated even-keeled pricing structure",
+        "most_frequent_percentage": 0.1875,
+        "avg_length": 33.6175
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.850375,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "category": {
+      "distribution": {
+        "unique_count": 6,
+        "most_frequent": "Sports",
+        "most_frequent_percentage": 17.0125,
+        "avg_length": 6.6355
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.99925,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "sale_date": {
+      "distribution": {
+        "unique_count": 731,
+        "most_frequent": "2023-12-16",
+        "most_frequent_percentage": 0.3,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.908625,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "sale_time": {
+      "distribution": {
+        "unique_count": 7643,
+        "most_frequent": "10:00:58",
+        "most_frequent_percentage": 0.05,
+        "avg_length": 8.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.044625,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "payment_method": {
+      "distribution": {
+        "unique_count": 5,
+        "most_frequent": "Credit Card",
+        "most_frequent_percentage": 38.737500000000004,
+        "avg_length": 9.1315
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.999375,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "sales_rep": {
+      "distribution": {
+        "unique_count": 7571,
+        "most_frequent": "Christopher Smith",
+        "most_frequent_percentage": 0.075,
+        "avg_length": 13.28975
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.053625,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "store_location": {
+      "distribution": {
+        "unique_count": 6414,
+        "most_frequent": "West Michael",
+        "most_frequent_percentage": 0.22499999999999998,
+        "avg_length": 12.056625
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.19825,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "region": {
+      "distribution": {
+        "unique_count": 5,
+        "most_frequent": "East",
+        "most_frequent_percentage": 21.224999999999998,
+        "avg_length": 4.971875
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.999375,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "notes": {
+      "distribution": {
+        "unique_count": 769,
+        "most_frequent": "Able imagine finish own sing visit leave.",
+        "most_frequent_percentage": 0.13003901170351106,
+        "avg_length": 34.854356306892065
+      },
+      "data_quality": {
+        "null_percentage": 90.3875,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    }
+  },
+  "datetime_insights": {},
+  "processing_recommendations": [
+    "Column 'quantity' is highly skewed - consider transformation",
+    "Column 'unit_price' is highly skewed - consider transformation",
+    "Column 'total_amount' is highly skewed - consider transformation",
+    "Column 'discount_percent' has high outlier ratio - consider outlier treatment",
+    "Column 'discount_percent' is highly skewed - consider transformation"
+  ],
+  "anomaly_indicators": {
+    "high_null_percentage": false,
+    "many_duplicates": "False",
+    "low_quality_score": "False",
+    "high_outlier_columns": 1
+  },
+  "clustering_potential": {
+    "suitable_for_clustering": true,
+    "numeric_features_available": 4,
+    "categorical_features_available": 12,
+    "recommended_clusters": 8,
+    "dimensionality_concerns": false
+  }
+}

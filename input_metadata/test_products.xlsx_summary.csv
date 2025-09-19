@@ -1,0 +1,13 @@
+Metric,Value
+File Name,test_products.xlsx
+File Size (bytes),5089
+Rows,5
+Columns,4
+Separator,'xlsx'
+Data Quality Score,100.0/100
+Memory Usage (bytes),826
+Duplicate Rows,0
+Numeric Columns,2
+Categorical Columns,2
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:27:41.890147

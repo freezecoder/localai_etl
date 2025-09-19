@@ -1,0 +1,499 @@
+{
+  "file_info": {
+    "name": "website_analytics.csv",
+    "size_bytes": 2758275,
+    "rows": 9000,
+    "columns": 23,
+    "separator": ",",
+    "quality_score": 93.56,
+    "processing_timestamp": "2025-09-19T10:21:07.123998"
+  },
+  "data_structure": {
+    "total_columns": 23,
+    "numeric_columns": 5,
+    "categorical_columns": 16,
+    "datetime_columns": 0,
+    "column_names": [
+      "session_id",
+      "page_url",
+      "page_title",
+      "page_type",
+      "date",
+      "hour",
+      "visitor_id",
+      "ip_address",
+      "user_agent",
+      "country",
+      "city",
+      "device_type",
+      "browser",
+      "traffic_source",
+      "page_views",
+      "session_duration",
+      "bounce_rate",
+      "conversion",
+      "revenue",
+      "is_bot",
+      "referrer",
+      "campaign_id",
+      "keywords"
+    ],
+    "column_types": {
+      "session_id": "object",
+      "page_url": "object",
+      "page_title": "object",
+      "page_type": "object",
+      "date": "object",
+      "hour": "int64",
+      "visitor_id": "object",
+      "ip_address": "object",
+      "user_agent": "object",
+      "country": "object",
+      "city": "object",
+      "device_type": "object",
+      "browser": "object",
+      "traffic_source": "object",
+      "page_views": "int64",
+      "session_duration": "int64",
+      "bounce_rate": "float64",
+      "conversion": "bool",
+      "revenue": "float64",
+      "is_bot": "bool",
+      "referrer": "object",
+      "campaign_id": "object",
+      "keywords": "object"
+    }
+  },
+  "data_quality": {
+    "overall_score": 93.56,
+    "total_nulls": 19822,
+    "duplicate_rows": "0",
+    "memory_usage_bytes": "10405854",
+    "null_percentage": 9.57584541062802
+  },
+  "numeric_insights": {
+    "hour": {
+      "distribution": {
+        "mean": 11.55411111111111,
+        "median": 12.0,
+        "std": 6.864196684285549,
+        "range": 23.0,
+        "iqr": 11.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0026666666666666666,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "page_views": {
+      "distribution": {
+        "mean": 10.682777777777778,
+        "median": 11.0,
+        "std": 5.7730086339047215,
+        "range": 19.0,
+        "iqr": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0022222222222222222,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "session_duration": {
+      "distribution": {
+        "mean": 1790.554,
+        "median": 1778.5,
+        "std": 1043.4466715176982,
+        "range": 3590.0,
+        "iqr": 1812.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.3708888888888889,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "bounce_rate": {
+      "distribution": {
+        "mean": 0.406295,
+        "median": 0.388,
+        "std": 0.12016295644346277,
+        "range": 0.6000000000000001,
+        "iqr": 0.14600000000000002
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.06566666666666666,
+        "outlier_ratio": 0.03277777777777778
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "revenue": {
+      "distribution": {
+        "mean": 12.528661111111111,
+        "median": 0.0,
+        "std": 64.00888358670827,
+        "range": 499.68,
+        "iqr": 0.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.04744444444444444,
+        "outlier_ratio": 0.04811111111111111
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": true,
+        "is_high_kurtosis": true
+      }
+    }
+  },
+  "categorical_insights": {
+    "session_id": {
+      "distribution": {
+        "unique_count": 9000,
+        "most_frequent": "SESS_00000001",
+        "most_frequent_percentage": 0.011111111111111112,
+        "avg_length": 13.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "page_url": {
+      "distribution": {
+        "unique_count": 1546,
+        "most_frequent": "https://example.com/list",
+        "most_frequent_percentage": 3.077777777777778,
+        "avg_length": 32.190555555555555
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.8282222222222222,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "page_title": {
+      "distribution": {
+        "unique_count": 9000,
+        "most_frequent": "A dark about.",
+        "most_frequent_percentage": 0.011111111111111112,
+        "avg_length": 22.934666666666665
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "page_type": {
+      "distribution": {
+        "unique_count": 6,
+        "most_frequent": "Homepage",
+        "most_frequent_percentage": 29.677777777777774,
+        "avg_length": 6.932444444444444
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9993333333333333,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "date": {
+      "distribution": {
+        "unique_count": 366,
+        "most_frequent": "2025-03-29",
+        "most_frequent_percentage": 0.47777777777777775,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9593333333333334,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "visitor_id": {
+      "distribution": {
+        "unique_count": 5953,
+        "most_frequent": "VIS_008663",
+        "most_frequent_percentage": 0.07777777777777778,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.33855555555555555,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "ip_address": {
+      "distribution": {
+        "unique_count": 9000,
+        "most_frequent": "1.102.170.136",
+        "most_frequent_percentage": 0.011111111111111112,
+        "avg_length": 13.229222222222223
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "user_agent": {
+      "distribution": {
+        "unique_count": 7532,
+        "most_frequent": "Mozilla/5.0 (compatible; MSIE 7.0; Windows NT 5.1; Trident/4.0)",
+        "most_frequent_percentage": 0.12222222222222222,
+        "avg_length": 93.10866666666666
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.16311111111111112,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "country": {
+      "distribution": {
+        "unique_count": 243,
+        "most_frequent": "Korea",
+        "most_frequent_percentage": 0.8888888888888888,
+        "avg_length": 10.541
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.973,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "city": {
+      "distribution": {
+        "unique_count": 6986,
+        "most_frequent": "New Michael",
+        "most_frequent_percentage": 0.13333333333333333,
+        "avg_length": 12.032333333333334
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.22377777777777777,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "device_type": {
+      "distribution": {
+        "unique_count": 3,
+        "most_frequent": "Desktop",
+        "most_frequent_percentage": 49.9,
+        "avg_length": 6.499
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9996666666666667,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "browser": {
+      "distribution": {
+        "unique_count": 5,
+        "most_frequent": "Chrome",
+        "most_frequent_percentage": 59.922222222222224,
+        "avg_length": 6.024555555555556
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9994444444444445,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "traffic_source": {
+      "distribution": {
+        "unique_count": 5,
+        "most_frequent": "Search",
+        "most_frequent_percentage": 35.099999999999994,
+        "avg_length": 6.114
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9994444444444445,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "referrer": {
+      "distribution": {
+        "unique_count": 2388,
+        "most_frequent": "https://rodriguez.com/",
+        "most_frequent_percentage": 0.25697503671071953,
+        "avg_length": 22.93942731277533
+      },
+      "data_quality": {
+        "null_percentage": 69.73333333333333,
+        "duplicate_ratio": 0.12334801762114538,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "campaign_id": {
+      "distribution": {
+        "unique_count": 100,
+        "most_frequent": "CAMP_006",
+        "most_frequent_percentage": 1.6853932584269662,
+        "avg_length": 8.0
+      },
+      "data_quality": {
+        "null_percentage": 80.22222222222221,
+        "duplicate_ratio": 0.9438202247191011,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "keywords": {
+      "distribution": {
+        "unique_count": 2674,
+        "most_frequent": "Congress, lead, social",
+        "most_frequent_percentage": 0.037397157816005985,
+        "avg_length": 20.602468212415857
+      },
+      "data_quality": {
+        "null_percentage": 70.28888888888889,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    }
+  },
+  "datetime_insights": {},
+  "processing_recommendations": [
+    "Column 'revenue' is highly skewed - consider transformation"
+  ],
+  "anomaly_indicators": {
+    "high_null_percentage": false,
+    "many_duplicates": "False",
+    "low_quality_score": "False",
+    "high_outlier_columns": 0
+  },
+  "clustering_potential": {
+    "suitable_for_clustering": true,
+    "numeric_features_available": 5,
+    "categorical_features_available": 16,
+    "recommended_clusters": 8,
+    "dimensionality_concerns": false
+  }
+}

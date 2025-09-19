@@ -1,0 +1,13 @@
+Metric,Value
+File Name,customer_data.csv
+File Size (bytes),981441
+Rows,5000
+Columns,17
+Separator,"','"
+Data Quality Score,96.58/100
+Memory Usage (bytes),4310513
+Duplicate Rows,0
+Numeric Columns,4
+Categorical Columns,12
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:21:53.291280

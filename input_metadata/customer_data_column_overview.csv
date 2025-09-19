@@ -1,0 +1,18 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+customer_id,Categorical,object,0,0.00%,5000
+name,Categorical,object,0,0.00%,5000
+email,Categorical,object,0,0.00%,5000
+phone,Categorical,object,0,0.00%,5000
+age,Numeric,int64,0,0.00%,5000
+age_group,Categorical,object,0,0.00%,5000
+city,Categorical,object,0,0.00%,5000
+state,Categorical,object,0,0.00%,5000
+country,Categorical,object,0,0.00%,5000
+registration_date,Categorical,object,0,0.00%,5000
+last_login,Categorical,object,0,0.00%,5000
+total_orders,Numeric,int64,0,0.00%,5000
+total_spent,Numeric,float64,0,0.00%,5000
+is_vip,Unknown,bool,0,0.00%,5000
+preferred_category,Categorical,object,0,0.00%,5000
+satisfaction_score,Numeric,int64,0,0.00%,5000
+notes,Categorical,object,3523,70.46%,1477

@@ -1,0 +1,20 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+item_id,Categorical,object,0,0.00%,3000
+product_name,Categorical,object,0,0.00%,3000
+category,Categorical,object,0,0.00%,3000
+sku,Categorical,object,0,0.00%,3000
+warehouse,Categorical,object,0,0.00%,3000
+current_stock,Numeric,int64,0,0.00%,3000
+reorder_level,Numeric,int64,0,0.00%,3000
+max_stock,Numeric,int64,0,0.00%,3000
+unit_cost,Numeric,float64,0,0.00%,3000
+selling_price,Numeric,float64,0,0.00%,3000
+supplier,Categorical,object,0,0.00%,3000
+last_restocked,Categorical,object,0,0.00%,3000
+movement_type,Categorical,object,0,0.00%,3000
+movement_quantity,Numeric,int64,0,0.00%,3000
+movement_date,Categorical,object,0,0.00%,3000
+is_active,Unknown,bool,0,0.00%,3000
+location_zone,Categorical,object,0,0.00%,3000
+shelf_life_days,Numeric,float64,2068,68.93%,932
+notes,Categorical,object,2391,79.70%,609

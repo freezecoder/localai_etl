@@ -1,0 +1,13 @@
+Metric,Value
+File Name,product_reviews.csv
+File Size (bytes),4686836
+Rows,7000
+Columns,19
+Separator,"','"
+Data Quality Score,92.19/100
+Memory Usage (bytes),9818909
+Duplicate Rows,0
+Numeric Columns,3
+Categorical Columns,14
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:25:07.825427

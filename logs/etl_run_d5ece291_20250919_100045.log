@@ -1,0 +1,1159 @@
+ETL Pipeline Run Log
+Run ID: d5ece291
+Start Time: 2025-09-19T09:57:48.240707
+End Time: 2025-09-19T10:00:45.918082
+Elapsed Time: 177.68 seconds
+================================================================================
+
+[38;5;129m╭─[0m[38;5;129m─────────────────────────────────────────────────────────────────────────────────────────[0m[38;5;129m ETL Pipeline Initialization [0m[38;5;129m──────────────────────────────────────────────────────────────────────────────────────────[0m[38;5;129m─╮[0m
+[38;5;129m│[0m [1;38;5;129mAI-Powered ETL Pipeline[0m                                                                                                                                                                                          [38;5;129m│[0m
+[38;5;129m│[0m Run ID: d5ece291                                                                                                                                                                                                 [38;5;129m│[0m
+[38;5;129m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [38;5;129m│[0m
+[38;5;129m│[0m Raw Data: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/raw_csv                                                                                                                                     [38;5;129m│[0m
+[38;5;129m│[0m Temporary: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/tmp_csv                                                                                                                                    [38;5;129m│[0m
+[38;5;129m│[0m Final Output: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv                                                                                                                               [38;5;129m│[0m
+[38;5;129m│[0m Metadata: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/input_metadata                                                                                                                              [38;5;129m│[0m
+[38;5;129m│[0m Logs: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/logs                                                                                                                                            [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32mFound [0m[1;32m9[0m[32m CSV files and [0m[1;32m1[0m[32m XLSX files to process in [0m[32m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/[0m[32mraw_csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_095748.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 1/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 0/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: inventory_data.csv[0m                                                                                                                                                                                 [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:57:48[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m240[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m1[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m0[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:57:50[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m There are 10 total files and none have been processed yet. The current index is 0, so we should start processing the first file.                                                                      [34m│[0m
+[34m│[0m [33mNext Step:[0m process_file                                                                                                                                                                                          [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for inventory_data.csv[0m
+[32mMetadata tables saved for inventory_data.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_095750.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: inventory_data.csv[0m                                                                                                                                                                                    [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (3000, 19)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 95.29/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 7[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 11[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:57:50[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1240[0m[34m characters, ~[0m[1;34m310[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m3000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m19[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m95.29[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m7[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m11[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m95.29[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m7[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"current_stock"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m196.48666666666668[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m240.75885050589784[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"reorder_level"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m143.65833333333333[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m130.50177713413413[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"categorical_insights"[0m[34m: [0m[1;34m{[0m
+[34m [0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:57:53[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m Need to give detailed steps: encoding, scaling, outlier handling (none), categorical encoding, feature engineering, validation. Provide rationale.                                                     [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: inventory_data.csv[0m                                                                                                                                                                                   [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for inventory_data.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m3000[0m[32m, [0m[1;32m19[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m3000[0m[32m, [0m[1;32m19[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m300[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_095802.json[0m
+[32mSuccessfully processed inventory_data.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_095802.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 2/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 1/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: sales_data.csv[0m                                                                                                                                                                                     [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:58:02[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m264[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m2[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m1[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:58:04[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m There are 10 total files, only one processed. Current file index 1 < 10 and sales_data.csv still needs processing.                                                                                    [34m│[0m
+[34m│[0m [33mNext Step:[0m process next file                                                                                                                                                                                     [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for sales_data.csv[0m
+[32mMetadata tables saved for sales_data.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_095804.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: sales_data.csv[0m                                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (8000, 17)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 95.99/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 4[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 12[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:58:04[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1212[0m[34m characters, ~[0m[1;34m303[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m8000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m17[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m95.99[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m4[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m12[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m95.99[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m4[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"quantity"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m2.41725[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m1.8567669173656023[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"unit_price"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m245.86918875[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m267.3962657493942[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"categorical_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"sale_id"[0m[34m: [0m[1;34m{[0m
+[34m      "unique_[0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:58:06[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m Need to give detailed steps, address unit_price skewness, outliers, high cardinality, missing in customer_id, etc.                                                                                     [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: sales_data.csv[0m                                                                                                                                                                                       [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for sales_data.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m8000[0m[32m, [0m[1;32m17[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m8000[0m[32m, [0m[1;32m17[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m773[0m[33m anomalies [0m[1;33m([0m[1;33m9.66[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_095814.json[0m
+[32mSuccessfully processed sales_data.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_095814.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 3/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 2/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: weather_data.csv[0m                                                                                                                                                                                   [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:58:14[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m288[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m3[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m2[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:58:17[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m Current file weather_data.csv has not been processed yet and there are more files to process (10 total, 2 already processed). The iteration count is low and no progress has been observed. Continue  [34m│[0m
+[34m│[0m processing the current file.                                                                                                                                                                                     [34m│[0m
+[34m│[0m [33mNext Step:[0m process weather_data.csv                                                                                                                                                                              [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for weather_data.csv[0m
+[32mMetadata tables saved for weather_data.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_095817.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: weather_data.csv[0m                                                                                                                                                                                      [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (6000, 18)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 98.0/100[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 8[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 10[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:58:17[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1327[0m[34m characters, ~[0m[1;34m331[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m6000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m18[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m98.0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m8[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m98.0[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"Column 'data_quality' is dominated by one value - consider if useful for analysis"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m8[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"temperature_c"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m15.145733333333334[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m11.429051389543869[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"temperature_f"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m59.26253333333334[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m20.572352803350753[0m[34m,[0m
+[34m      "nu[0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:58:19[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m Need to propose transformations: scaling, encoding, outlier handling (none), missing values none, categorical cardinality, feature engineering, etc.                                                   [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: weather_data.csv[0m                                                                                                                                                                                     [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for weather_data.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m6000[0m[32m, [0m[1;32m18[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m6000[0m[32m, [0m[1;32m18[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m600[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_095835.json[0m
+[32mSuccessfully processed weather_data.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_095835.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 4/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 3/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: employee_data.csv[0m                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:58:35[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m313[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m4[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"weather_data.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m3[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"employee_data.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:59:38[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m Current file employee_data.csv is at index 3 of 10 and has not been processed yet. The pipeline still has more files to work on.                                                                      [34m│[0m
+[34m│[0m [33mNext Step:[0m process employee_data.csv                                                                                                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for employee_data.csv[0m
+[32mMetadata tables saved for employee_data.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_095938.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: employee_data.csv[0m                                                                                                                                                                                     [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (2000, 20)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 94.96/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 4[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 14[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:59:38[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1216[0m[34m characters, ~[0m[1;34m304[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"employee_data.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m2000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m20[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m94.96[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m4[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m14[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m94.96[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m4[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"salary"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m54917.0777385159[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m26983.34018099401[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.95[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"bonus"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m1464.52992[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m2728.3758512664003[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"categorical_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"employee_id"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:59:40[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m                                                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m                                                                                                                                                                                                 [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m                                                                                                                                                                                                 [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: employee_data.csv[0m                                                                                                                                                                                    [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for employee_data.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m2000[0m[32m, [0m[1;32m20[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m2000[0m[32m, [0m[1;32m20[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m200[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_095941.json[0m
+[32mSuccessfully processed employee_data.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_095941.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 5/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 4/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: website_analytics.csv[0m                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:59:41[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m342[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m5[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m    [0m[34m"employee_data.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m4[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"website_analytics.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:59:42[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m Current file index 4 < total 10 and website_analytics.csv has not been processed yet.                                                                                                                 [34m│[0m
+[34m│[0m [33mNext Step:[0m process current file                                                                                                                                                                                  [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for website_analytics.csv[0m
+[32mMetadata tables saved for website_analytics.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_095942.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: website_analytics.csv[0m                                                                                                                                                                                 [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (9000, 23)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 93.56/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 5[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 16[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:59:42[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1229[0m[34m characters, ~[0m[1;34m307[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"website_analytics.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m9000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m23[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m93.56[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m5[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m16[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m93.56[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m5[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"hour"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m11.55411111111111[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m6.864196684285549[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"page_views"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m10.682777777777778[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m5.7730086339047215[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"categorical_insights"[0m[34m: [0m[1;34m{[0m
+[34m    "session[0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:59:45[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m We need to identify missing aspects: no datetime, categorical cardinality, encoding, scaling, outlier handling. Provide steps.                                                                         [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: website_analytics.csv[0m                                                                                                                                                                                [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for website_analytics.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m9000[0m[32m, [0m[1;32m23[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m9000[0m[32m, [0m[1;32m23[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m900[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_095956.json[0m
+[32mSuccessfully processed website_analytics.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_095956.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 6/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 5/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: customer_data.csv[0m                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:59:56[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m367[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m6[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m    [0m[34m"employee_data.csv"[0m[34m,[0m
+[34m    [0m[34m"website_analytics.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m5[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"customer_data.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m09:59:58[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m Current file customer_data.csv has not processed yet and index 5 < total 10.                                                                                                                          [34m│[0m
+[34m│[0m [33mNext Step:[0m process customer_data.csv                                                                                                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for customer_data.csv[0m
+[32mMetadata tables saved for customer_data.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_095958.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: customer_data.csv[0m                                                                                                                                                                                     [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (5000, 17)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 96.58/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 4[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 12[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m09:59:58[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1200[0m[34m characters, ~[0m[1;34m300[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"customer_data.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m5000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m17[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m96.58[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m4[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m12[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m96.58[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m4[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"age"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m49.1476[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m18.15011017982831[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"total_orders"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m33.0268[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m33.21709133550614[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"categorical_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"customer_id"[0m[34m: [0m[1;34m{[0m
+[34m      "unique_co[0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:04[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m Need to produce JSON metadata with recommendations. Provide transformations: encoding, scaling, outlier handling, feature engineering, validation. Use structure.<|channel|>commentary                 [33m│[0m
+[33m│[0m to=final<|message|>**Recommended Data‑Processing Pipeline for `customer_data.csv`** – *JSON Metadata Output* (ready to be consumed by downstream ETL or ML tooling) :   ```json {                                [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m The dataset is already clean (0 % nulls, no duplicates) and has a high quality score (96.58).  The main focus should therefore be on preparing the data for modelling: encoding                 [33m│[0m
+[33m│[0m high‑cardinality identifiers, scaling numeric features, and creating useful derived attributes.  The following steps are recommended (in priority order):                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m                                                                                                                                                                                                 [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: customer_data.csv[0m                                                                                                                                                                                    [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for customer_data.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m5000[0m[32m, [0m[1;32m17[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m5000[0m[32m, [0m[1;32m17[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m500[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_100015.json[0m
+[32mSuccessfully processed customer_data.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_100015.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 7/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 6/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: demo_data.csv[0m                                                                                                                                                                                      [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m10:00:15[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m388[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m7[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m    [0m[34m"employee_data.csv"[0m[34m,[0m
+[34m    [0m[34m"website_analytics.csv"[0m[34m,[0m
+[34m    [0m[34m"customer_data.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m6[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"demo_data.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:16[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m Current file demo_data.csv at index 6 has not yet processed and there are total 10 files. Continue processing.                                                                                        [34m│[0m
+[34m│[0m [33mNext Step:[0m process                                                                                                                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for demo_data.csv[0m
+[32mMetadata tables saved for demo_data.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_100016.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: demo_data.csv[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (100, 8)[0m                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [1;33mQuality Score: 95.45/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 3[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 5[0m                                                                                                                                                                                           [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m10:00:16[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1268[0m[34m characters, ~[0m[1;34m317[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"demo_data.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m100[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m8[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m95.45[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m3[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m5[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m95.45[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"Column 'Missing_Field' is dominated by one value - consider if useful for analysis"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m3[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"ID"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m50.5[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m29.011491975882016[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"Age"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m50.27[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m19.176403323992865[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:19[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m Need to produce JSON metadata with sections. Provide transformations. Use given data.                                                                                                                  [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m ...?                                                                                                                                                                                            [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m                                                                                                                                                                                                 [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: demo_data.csv[0m                                                                                                                                                                                        [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for demo_data.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m100[0m[32m, [0m[1;32m8[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m100[0m[32m, [0m[1;32m8[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m10[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_100019.json[0m
+[32mSuccessfully processed demo_data.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_100019.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 8/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 7/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: financial_data.csv[0m                                                                                                                                                                                 [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m10:00:19[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m414[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m8[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m    [0m[34m"employee_data.csv"[0m[34m,[0m
+[34m    [0m[34m"website_analytics.csv"[0m[34m,[0m
+[34m    [0m[34m"customer_data.csv"[0m[34m,[0m
+[34m    [0m[34m"demo_data.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m7[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"financial_data.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:21[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m We have 10 total files and only 7 processed. Current file index 7 (0-based?) indicates there are still remaining files to process. No progress yet on current file, so continue.                      [34m│[0m
+[34m│[0m [33mNext Step:[0m ..                                                                                                                                                                                                    [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for financial_data.csv[0m
+[32mMetadata tables saved for financial_data.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_100021.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: financial_data.csv[0m                                                                                                                                                                                    [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (4000, 17)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 92.33/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 2[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 14[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m10:00:21[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1306[0m[34m characters, ~[0m[1;34m326[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"financial_data.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m4000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m17[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m92.33[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m2[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m14[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m92.33[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"Column 'status' is dominated by one value - consider if useful for analysis"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m2[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"amount"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m278.8925[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m913.2138099726282[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m3.2[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"balance_after"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m22446.438425[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m15774.861889895576[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:28[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m Need to output JSON metadata with detailed recommendations. Provide transformations: handle missing in amount, outliers, standardization, encoding high-cardinality, etc.We need to output structured  [33m│[0m
+[33m│[0m JSON with sections as defined. Provide transformations and steps.```jsoncjsonc{                                                                                                                                  [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m The following JSON object follows the exact schema defined in the prompt.  It contains a concise, data‑driven set of transformations and processing steps that address the most critical issues [33m│[0m
+[33m│[0m first (missing values in *amount*, high cardinality, potential skewness, and the dominated *status* column).  Each recommendation is accompanied by a short rationale so that downstream analysts can            [33m│[0m
+[33m│[0m immediately understand the impact of the suggested change.                                                                                                                                                       [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m                                                                                                                                                                                                 [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: financial_data.csv[0m                                                                                                                                                                                   [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for financial_data.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m4000[0m[32m, [0m[1;32m17[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m4000[0m[32m, [0m[1;32m17[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m400[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_100029.json[0m
+[32mSuccessfully processed financial_data.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_100029.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 9/50[0m                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [1;34mProcessed Files: 8/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: product_reviews.csv[0m                                                                                                                                                                                [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m10:00:29[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m441[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m9[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m    [0m[34m"employee_data.csv"[0m[34m,[0m
+[34m    [0m[34m"website_analytics.csv"[0m[34m,[0m
+[34m    [0m[34m"customer_data.csv"[0m[34m,[0m
+[34m    [0m[34m"demo_data.csv"[0m[34m,[0m
+[34m    [0m[34m"financial_data.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m8[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"product_reviews.csv"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:32[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m continue                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m We have 10 total files, processed 8, current index 8 (0-based? but still more to process). Continue.{                                                                                                 [34m│[0m
+[34m│[0m [33mNext Step:[0m continue                                                                                                                                                                                              [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[34mUsing cached metadata for product_reviews.csv[0m
+[32mMetadata tables saved for product_reviews.csv[0m
+[36mIncremental report saved: report_data_analysis_20250919_100032.json[0m
+[33m╭─[0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m Enhanced Data Analysis [0m[33m────────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;33mAnalyzing: product_reviews.csv[0m                                                                                                                                                                                   [33m│[0m
+[33m│[0m [1;33mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [33m│[0m
+[33m│[0m [1;33mShape: (7000, 19)[0m                                                                                                                                                                                                [33m│[0m
+[33m│[0m [1;33mQuality Score: 92.19/100[0m                                                                                                                                                                                         [33m│[0m
+[33m│[0m [1;33mNumeric Columns: 3[0m                                                                                                                                                                                               [33m│[0m
+[33m│[0m [1;33mCategorical Columns: 14[0m                                                                                                                                                                                          [33m│[0m
+[33m│[0m [1;33mSeparator: ','[0m                                                                                                                                                                                                   [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI analysis with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m10:00:32[0m[1;34m][0m[34m Data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m1321[0m[34m characters, ~[0m[1;34m330[0m[34m tokens[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"file_info"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"name"[0m[34m: [0m[34m"product_reviews.csv"[0m[34m,[0m
+[34m    [0m[34m"rows"[0m[34m: [0m[1;34m7000[0m[34m,[0m
+[34m    [0m[34m"columns"[0m[34m: [0m[1;34m19[0m[34m,[0m
+[34m    [0m[34m"quality_score"[0m[34m: [0m[1;34m92.19[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_structure"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"numeric_columns"[0m[34m: [0m[1;34m3[0m[34m,[0m
+[34m    [0m[34m"categorical_columns"[0m[34m: [0m[1;34m14[0m[34m,[0m
+[34m    [0m[34m"datetime_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"data_quality"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"overall_score"[0m[34m: [0m[1;34m92.19[0m[34m,[0m
+[34m    [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m    [0m[34m"duplicate_rows"[0m[34m: [0m[34m"0"[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"processing_recommendations"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"Column 'language' is dominated by one value - consider if useful for analysis"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"anomaly_indicators"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"high_null_percentage"[0m[34m: false,[0m
+[34m    [0m[34m"many_duplicates"[0m[34m: false,[0m
+[34m    [0m[34m"low_quality_score"[0m[34m: false,[0m
+[34m    [0m[34m"high_outlier_columns"[0m[34m: [0m[1;34m0[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"clustering_potential"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"suitable_for_clustering"[0m[34m: true,[0m
+[34m    [0m[34m"numeric_features_available"[0m[34m: [0m[1;34m3[0m
+[34m  [0m[1;34m}[0m[34m,[0m
+[34m  [0m[34m"numeric_insights"[0m[34m: [0m[1;34m{[0m
+[34m    [0m[34m"rating"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m3.8435714285714284[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m1.605272011329914[0m[34m,[0m
+[34m      [0m[34m"null_percentage"[0m[34m: [0m[1;34m0.0[0m[34m,[0m
+[34m      [0m[34m"outlier_ratio"[0m[34m: [0m[1;34m0[0m
+[34m    [0m[1;34m}[0m[34m,[0m
+[34m    [0m[34m"helpful_votes"[0m[34m: [0m[1;34m{[0m
+[34m      [0m[34m"mean"[0m[34m: [0m[1;34m25.148714285714284[0m[34m,[0m
+[34m      [0m[34m"std"[0m[34m: [0m[1;34m14.796790836662716[0m[34m,[0m
+[34m      "null_per[0m[34m...[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:34[0m[1;32m][0m[32m AI analysis completed successfully[0m
+[33m╭─[0m[33m──────────────────────────────────────────────────────────────────────────────────────────[0m[33m AI Enhanced Data Analysis [0m[33m───────────────────────────────────────────────────────────────────────────────────────────[0m[33m─╮[0m
+[33m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mAnalysis:[0m Need to propose transformations: encoding, scaling, feature engineering, handling cardinality, etc.                                                                                                    [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mRecommendations:[0m ...                                                                                                                                                                                             [33m│[0m
+[33m│[0m                                                                                                                                                                                                                  [33m│[0m
+[33m│[0m [33mTransformations:[0m                                                                                                                                                                                                 [33m│[0m
+[33m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32m╭─[0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m ETL Processing [0m[32m────────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mProcessing: product_reviews.csv[0m                                                                                                                                                                                  [32m│[0m
+[32m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [32m│[0m
+[32m│[0m Timeout: 60 seconds                                                                                                                                                                                              [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting data cleaning for product_reviews.csv [0m[1;33m([0m[33mtimeout: [0m[1;33m5[0m[33m minutes[0m[1;33m)[0m
+[32mCleaned data: [0m[1;32m([0m[1;32m7000[0m[32m, [0m[1;32m19[0m[1;32m)[0m[32m -> [0m[1;32m([0m[1;32m7000[0m[32m, [0m[1;32m19[0m[1;32m)[0m
+[33mStarting anomaly detection [0m[1;33m([0m[33mtimeout: [0m[1;33m3[0m[33m minutes[0m[1;33m)[0m
+[33mDetected [0m[1;33m700[0m[33m anomalies [0m[1;33m([0m[1;33m10.00[0m[33m%[0m[1;33m)[0m
+[33mStarting clustering analysis [0m[1;33m([0m[33mtimeout: [0m[1;33m4[0m[33m minutes[0m[1;33m)[0m
+[34mClustering completed with [0m[1;34m3[0m[34m clusters[0m
+[36mIncremental report saved: report_file_processed_20250919_100043.json[0m
+[32mSuccessfully processed product_reviews.csv[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[36mIncremental report saved: report_decision_phase_20250919_100043.json[0m
+[34m╭─[0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Phase [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mETL Pipeline Status[0m                                                                                                                                                                                              [34m│[0m
+[34m│[0m [1;34mIteration: 10/50[0m                                                                                                                                                                                                 [34m│[0m
+[34m│[0m [1;34mProcessed Files: 9/10[0m                                                                                                                                                                                            [34m│[0m
+[34m│[0m [1;34mCurrent File: test_products.xlsx[0m                                                                                                                                                                                 [34m│[0m
+[34m│[0m [1;34mGoal: Test new features with XLSX support[0m                                                                                                                                                                        [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[33mStarting AI decision making with timeout protection[0m[33m...[0m
+[1;34m[[0m[1;34m2025[0m[34m-[0m[1;34m09[0m[34m-[0m[1;34m19[0m[34m [0m[1;34m10:00:43[0m[1;34m][0m[34m Decision data being sent to AI [0m[1;34m([0m[34mlength: [0m[1;34m468[0m[34m characters[0m[1;34m)[0m[34m:[0m
+[1;34m{[0m
+[34m  [0m[34m"iteration_count"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"max_iterations"[0m[34m: [0m[1;34m50[0m[34m,[0m
+[34m  [0m[34m"goal"[0m[34m: [0m[34m"Test new features with XLSX support"[0m[34m,[0m
+[34m  [0m[34m"total_files"[0m[34m: [0m[1;34m10[0m[34m,[0m
+[34m  [0m[34m"processed_files"[0m[34m: [0m[1;34m[[0m
+[34m    [0m[34m"inventory_data.csv"[0m[34m,[0m
+[34m    [0m[34m"sales_data.csv"[0m[34m,[0m
+[34m    [0m[34m"weather_data.csv"[0m[34m,[0m
+[34m    [0m[34m"employee_data.csv"[0m[34m,[0m
+[34m    [0m[34m"website_analytics.csv"[0m[34m,[0m
+[34m    [0m[34m"customer_data.csv"[0m[34m,[0m
+[34m    [0m[34m"demo_data.csv"[0m[34m,[0m
+[34m    [0m[34m"financial_data.csv"[0m[34m,[0m
+[34m    [0m[34m"product_reviews.csv"[0m
+[34m  [0m[1;34m][0m[34m,[0m
+[34m  [0m[34m"current_file_index"[0m[34m: [0m[1;34m9[0m[34m,[0m
+[34m  [0m[34m"current_file"[0m[34m: [0m[34m"test_products.xlsx"[0m[34m,[0m
+[34m  [0m[34m"transformation_log"[0m[34m: [0m[1;34m[[0m[1;34m][0m
+[1;34m}[0m
+[1;32m[[0m[1;32m2025[0m[32m-[0m[1;32m09[0m[32m-[0m[1;32m19[0m[32m [0m[1;32m10:00:45[0m[1;32m][0m[32m AI decision making completed successfully[0m
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m ETL Decision Result [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;36mGoal:[0m Test new features with XLSX support                                                                                                                                                                        [34m│[0m
+[34m│[0m                                                                                                                                                                                                                  [34m│[0m
+[34m│[0m [33mDecision:[0m complete                                                                                                                                                                                               [34m│[0m
+[34m│[0m [33mRationale:[0m All 10 files have been processed; current index is 1 beyond last file. No further processing needed.                                                                                                  [34m│[0m
+[34m│[0m [33mNext Step:[0m - ...                                                                                                                                                                                                 [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[38;5;129m╭─[0m[38;5;129m────────────────────────────────────────────────────────────────────────────────────────────[0m[38;5;129m Pipeline Finalization [0m[38;5;129m─────────────────────────────────────────────────────────────────────────────────────────────[0m[38;5;129m─╮[0m
+[38;5;129m│[0m [1;38;5;129mETL Pipeline Complete![0m                                                                                                                                                                                           [38;5;129m│[0m
+[38;5;129m│[0m [1;36mGoal Achieved:[0m Test new features with XLSX support                                                                                                                                                               [38;5;129m│[0m
+[38;5;129m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[36mIncremental report saved: report_pipeline_complete_20250919_100045.json[0m
+[34mProgress saved to [0m[34m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/[0m[34metl_progress.json[0m
+[38;5;129m╭─[0m[38;5;129m────────────────────────────────────────────────────────────────────────────────────────────────[0m[38;5;129m Final Summary [0m[38;5;129m─────────────────────────────────────────────────────────────────────────────────────────────────[0m[38;5;129m─╮[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m ETL Pipeline Final Summary                                                                                                                                                                                       [38;5;129m│[0m
+[38;5;129m│[0m ==========================                                                                                                                                                                                       [38;5;129m│[0m
+[38;5;129m│[0m ETL Pipeline Progress Report                                                                                                                                                                                     [38;5;129m│[0m
+[38;5;129m│[0m ============================                                                                                                                                                                                     [38;5;129m│[0m
+[38;5;129m│[0m Timestamp: 2025-09-19 10:00:45                                                                                                                                                                                   [38;5;129m│[0m
+[38;5;129m│[0m Iteration: 10/50                                                                                                                                                                                                 [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m File Processing Progress:                                                                                                                                                                                        [38;5;129m│[0m
+[38;5;129m│[0m - Total files to process: 10                                                                                                                                                                                     [38;5;129m│[0m
+[38;5;129m│[0m - Files processed: 9                                                                                                                                                                                             [38;5;129m│[0m
+[38;5;129m│[0m - Current file: test_products.xlsx                                                                                                                                                                               [38;5;129m│[0m
+[38;5;129m│[0m - Completion: 90.0%                                                                                                                                                                                              [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Processed Files:                                                                                                                                                                                                 [38;5;129m│[0m
+[38;5;129m│[0m   ✓ inventory_data.csv                                                                                                                                                                                           [38;5;129m│[0m
+[38;5;129m│[0m   ✓ sales_data.csv                                                                                                                                                                                               [38;5;129m│[0m
+[38;5;129m│[0m   ✓ weather_data.csv                                                                                                                                                                                             [38;5;129m│[0m
+[38;5;129m│[0m   ✓ employee_data.csv                                                                                                                                                                                            [38;5;129m│[0m
+[38;5;129m│[0m   ✓ website_analytics.csv                                                                                                                                                                                        [38;5;129m│[0m
+[38;5;129m│[0m   ✓ customer_data.csv                                                                                                                                                                                            [38;5;129m│[0m
+[38;5;129m│[0m   ✓ demo_data.csv                                                                                                                                                                                                [38;5;129m│[0m
+[38;5;129m│[0m   ✓ financial_data.csv                                                                                                                                                                                           [38;5;129m│[0m
+[38;5;129m│[0m   ✓ product_reviews.csv                                                                                                                                                                                          [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Recent Transformations:                                                                                                                                                                                          [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Data Quality Summary:                                                                                                                                                                                            [38;5;129m│[0m
+[38;5;129m│[0m - Files analyzed: 9                                                                                                                                                                                              [38;5;129m│[0m
+[38;5;129m│[0m - Total transformations applied: 0                                                                                                                                                                               [38;5;129m│[0m
+[38;5;129m│[0m - Anomaly detection completed: Yes                                                                                                                                                                               [38;5;129m│[0m
+[38;5;129m│[0m - Clustering completed: Yes                                                                                                                                                                                      [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Goal: Test new features with XLSX support                                                                                                                                                                        [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Data Quality Improvements:                                                                                                                                                                                       [38;5;129m│[0m
+[38;5;129m│[0m - Standardized column names                                                                                                                                                                                      [38;5;129m│[0m
+[38;5;129m│[0m - Handled missing values                                                                                                                                                                                         [38;5;129m│[0m
+[38;5;129m│[0m - Removed duplicates                                                                                                                                                                                             [38;5;129m│[0m
+[38;5;129m│[0m - Capped outliers                                                                                                                                                                                                [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Anomaly Detection:                                                                                                                                                                                               [38;5;129m│[0m
+[38;5;129m│[0m - Applied Isolation Forest algorithm                                                                                                                                                                             [38;5;129m│[0m
+[38;5;129m│[0m - Identified potential data quality issues                                                                                                                                                                       [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Clustering Analysis:                                                                                                                                                                                             [38;5;129m│[0m
+[38;5;129m│[0m - Performed K-means clustering                                                                                                                                                                                   [38;5;129m│[0m
+[38;5;129m│[0m - Identified data patterns and groupings                                                                                                                                                                         [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Output Files:                                                                                                                                                                                                    [38;5;129m│[0m
+[38;5;129m│[0m - Cleaned data: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv                                                                                                                             [38;5;129m│[0m
+[38;5;129m│[0m - Analysis reports: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv                                                                                                                         [38;5;129m│[0m
+[38;5;129m│[0m - Progress reports: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/final_csv/incremental_reports                                                                                                     [38;5;129m│[0m
+[38;5;129m│[0m - Transformation logs: Available in analysis files                                                                                                                                                               [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m│[0m Pipeline completed at 2025-09-19 10:00:45                                                                                                                                                                        [38;5;129m│[0m
+[38;5;129m│[0m Total iterations: 10                                                                                                                                                                                             [38;5;129m│[0m
+[38;5;129m│[0m                                                                                                                                                                                                                  [38;5;129m│[0m
+[38;5;129m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m

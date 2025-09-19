@@ -1,0 +1,12 @@
+Column,Count,Non-Null,Null,Null %,Unique Values,Duplicates,Most Frequent,Most Frequent Count,Most Frequent %,Avg Length,Min Length,Max Length,Empty Strings,Whitespace Only
+item_id,3000,3000,0,0.00%,3000,0,ITEM_000001,1,0.03%,11.00,11,11,0,0
+product_name,3000,3000,0,0.00%,2992,8,Fundamental web-enabled algorithm,2,0.07%,33.48,19,57,0,0
+category,3000,3000,0,0.00%,6,2994,Electronics,730,24.33%,7.14,4,11,0,0
+sku,3000,3000,0,0.00%,2996,4,SKU_173953,2,0.07%,10.00,10,10,0,0
+warehouse,3000,3000,0,0.00%,20,2980,WH_007,174,5.80%,6.00,6,6,0,0
+supplier,3000,3000,0,0.00%,2793,207,Davis Ltd,6,0.20%,16.49,7,34,0,0
+last_restocked,3000,3000,0,0.00%,366,2634,2024-10-21,16,0.53%,10.00,10,10,0,0
+movement_type,3000,3000,0,0.00%,4,2996,OUT,1211,40.37%,3.81,2,10,0,0
+movement_date,3000,3000,0,0.00%,30,2970,2025-08-25,115,3.83%,10.00,10,10,0,0
+location_zone,3000,3000,0,0.00%,4,2996,D,776,25.87%,1.00,1,1,0,0
+notes,609,609,2391,79.70%,609,0,A little training grow poor. Success rate five save apply dream.,1,0.16%,58.82,25,79,0,0

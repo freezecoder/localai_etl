@@ -1,0 +1,18 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+transaction_id,Categorical,object,0,0.00%,4000
+account_id,Categorical,object,0,0.00%,4000
+account_type,Categorical,object,0,0.00%,4000
+account_holder,Categorical,object,0,0.00%,4000
+transaction_type,Categorical,object,0,0.00%,4000
+amount,Numeric,float64,128,3.20%,3872
+currency,Categorical,object,0,0.00%,4000
+transaction_date,Categorical,object,0,0.00%,4000
+posting_date,Categorical,object,0,0.00%,4000
+description,Categorical,object,0,0.00%,4000
+merchant,Categorical,object,3525,88.12%,475
+category,Categorical,object,0,0.00%,4000
+balance_after,Numeric,float64,0,0.00%,4000
+is_recurring,Unknown,bool,0,0.00%,4000
+reference_number,Categorical,object,0,0.00%,4000
+status,Categorical,object,0,0.00%,4000
+notes,Categorical,object,3394,84.85%,606

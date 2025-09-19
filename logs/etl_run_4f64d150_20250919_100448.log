@@ -1,0 +1,15 @@
+ETL Pipeline Run Log
+Run ID: 4f64d150
+Start Time: 2025-09-19T10:04:48.686034
+End Time: 2025-09-19T10:04:48.687497
+Elapsed Time: 0.00 seconds
+================================================================================
+
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m Metadata Processing [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mMetadata-Only Processing Mode[0m                                                                                                                                                                                    [34m│[0m
+[34m│[0m Raw Data: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/raw_csv                                                                                                                                     [34m│[0m
+[34m│[0m Metadata Output: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/input_metadata                                                                                                                       [34m│[0m
+[34m│[0m Force Refresh: False                                                                                                                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32mFound [0m[1;32m0[0m[32m CSV files and [0m[1;32m0[0m[32m XLSX files matching pattern [0m[32m'nonexistent'[0m[32m in [0m[32m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/[0m[32mraw_csv[0m
+[31mNo CSV or XLSX files found matching pattern [0m[31m'nonexistent'[0m[31m in raw_csv directory![0m

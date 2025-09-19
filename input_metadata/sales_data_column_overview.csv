@@ -1,0 +1,18 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+sale_id,Categorical,object,0,0.00%,8000
+customer_id,Categorical,object,410,5.12%,7590
+product_id,Categorical,object,0,0.00%,8000
+product_name,Categorical,object,0,0.00%,8000
+category,Categorical,object,0,0.00%,8000
+quantity,Numeric,int64,0,0.00%,8000
+unit_price,Numeric,float64,0,0.00%,8000
+total_amount,Numeric,float64,0,0.00%,8000
+sale_date,Categorical,object,0,0.00%,8000
+sale_time,Categorical,object,0,0.00%,8000
+payment_method,Categorical,object,0,0.00%,8000
+discount_percent,Numeric,float64,0,0.00%,8000
+sales_rep,Categorical,object,0,0.00%,8000
+store_location,Categorical,object,0,0.00%,8000
+region,Categorical,object,0,0.00%,8000
+is_return,Unknown,bool,0,0.00%,8000
+notes,Categorical,object,7231,90.39%,769

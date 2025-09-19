@@ -1,0 +1,21 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+employee_id,Categorical,object,0,0.00%,2000
+first_name,Categorical,object,0,0.00%,2000
+last_name,Categorical,object,0,0.00%,2000
+email,Categorical,object,0,0.00%,2000
+phone,Categorical,object,0,0.00%,2000
+department,Categorical,object,0,0.00%,2000
+position,Categorical,object,0,0.00%,2000
+manager_id,Categorical,object,398,19.90%,1602
+hire_date,Categorical,object,0,0.00%,2000
+salary,Numeric,float64,19,0.95%,1981
+bonus,Numeric,float64,0,0.00%,2000
+location,Categorical,object,0,0.00%,2000
+work_remote,Unknown,bool,0,0.00%,2000
+performance_rating,Numeric,int64,0,0.00%,2000
+years_experience,Numeric,int64,0,0.00%,2000
+education_level,Categorical,object,0,0.00%,2000
+skills,Categorical,object,0,0.00%,2000
+is_active,Unknown,bool,0,0.00%,2000
+last_review_date,Categorical,object,0,0.00%,2000
+notes,Categorical,object,1622,81.10%,378

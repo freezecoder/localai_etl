@@ -1,0 +1,13 @@
+Metric,Value
+File Name,employee_data.csv
+File Size (bytes),432175
+Rows,2000
+Columns,20
+Separator,"','"
+Data Quality Score,94.96/100
+Memory Usage (bytes),1956774
+Duplicate Rows,0
+Numeric Columns,4
+Categorical Columns,14
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:18:58.527873

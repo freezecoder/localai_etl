@@ -1,0 +1,72 @@
+ETL Pipeline Run Log
+Run ID: a5aebeec
+Start Time: 2025-09-19T09:57:36.441624
+End Time: 2025-09-19T09:57:36.580021
+Elapsed Time: 0.14 seconds
+================================================================================
+
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m Metadata Processing [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mMetadata-Only Processing Mode[0m                                                                                                                                                                                    [34m│[0m
+[34m│[0m Raw Data: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/raw_csv                                                                                                                                     [34m│[0m
+[34m│[0m Metadata Output: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/input_metadata                                                                                                                       [34m│[0m
+[34m│[0m Force Refresh: False                                                                                                                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32mFound [0m[1;32m9[0m[32m CSV files and [0m[1;32m1[0m[32m XLSX files to process in [0m[32m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/[0m[32mraw_csv[0m
+
+[36mProcessing [0m[1;36m1[0m[36m/[0m[1;36m10[0m[36m: inventory_data.csv[0m
+[34mUsing cached metadata for inventory_data.csv[0m
+[32mMetadata tables saved for inventory_data.csv[0m
+[32m✓ Successfully processed inventory_data.csv[0m
+
+[36mProcessing [0m[1;36m2[0m[36m/[0m[1;36m10[0m[36m: sales_data.csv[0m
+[34mUsing cached metadata for sales_data.csv[0m
+[32mMetadata tables saved for sales_data.csv[0m
+[32m✓ Successfully processed sales_data.csv[0m
+
+[36mProcessing [0m[1;36m3[0m[36m/[0m[1;36m10[0m[36m: weather_data.csv[0m
+[34mUsing cached metadata for weather_data.csv[0m
+[32mMetadata tables saved for weather_data.csv[0m
+[32m✓ Successfully processed weather_data.csv[0m
+
+[36mProcessing [0m[1;36m4[0m[36m/[0m[1;36m10[0m[36m: employee_data.csv[0m
+[34mUsing cached metadata for employee_data.csv[0m
+[32mMetadata tables saved for employee_data.csv[0m
+[32m✓ Successfully processed employee_data.csv[0m
+
+[36mProcessing [0m[1;36m5[0m[36m/[0m[1;36m10[0m[36m: website_analytics.csv[0m
+[34mUsing cached metadata for website_analytics.csv[0m
+[32mMetadata tables saved for website_analytics.csv[0m
+[32m✓ Successfully processed website_analytics.csv[0m
+
+[36mProcessing [0m[1;36m6[0m[36m/[0m[1;36m10[0m[36m: customer_data.csv[0m
+[34mUsing cached metadata for customer_data.csv[0m
+[32mMetadata tables saved for customer_data.csv[0m
+[32m✓ Successfully processed customer_data.csv[0m
+
+[36mProcessing [0m[1;36m7[0m[36m/[0m[1;36m10[0m[36m: demo_data.csv[0m
+[34mUsing cached metadata for demo_data.csv[0m
+[32mMetadata tables saved for demo_data.csv[0m
+[32m✓ Successfully processed demo_data.csv[0m
+
+[36mProcessing [0m[1;36m8[0m[36m/[0m[1;36m10[0m[36m: financial_data.csv[0m
+[34mUsing cached metadata for financial_data.csv[0m
+[32mMetadata tables saved for financial_data.csv[0m
+[32m✓ Successfully processed financial_data.csv[0m
+
+[36mProcessing [0m[1;36m9[0m[36m/[0m[1;36m10[0m[36m: product_reviews.csv[0m
+[34mUsing cached metadata for product_reviews.csv[0m
+[32mMetadata tables saved for product_reviews.csv[0m
+[32m✓ Successfully processed product_reviews.csv[0m
+
+[36mProcessing [0m[1;36m10[0m[36m/[0m[1;36m10[0m[36m: test_products.xlsx[0m
+[33mGenerating fresh metadata for test_products.xlsx[0m
+[34mLLM metadata saved: test_products_llm_model.json[0m
+[32mMetadata tables saved for test_products.xlsx[0m
+[32m✓ Successfully processed test_products.xlsx[0m
+[32m╭─[0m[32m──────────────────────────────────────────────────────────────────────────────────────────────[0m[32m Processing Summary [0m[32m──────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mMetadata Processing Complete![0m                                                                                                                                                                                    [32m│[0m
+[32m│[0m Files processed: 10                                                                                                                                                                                              [32m│[0m
+[32m│[0m Files failed: 0                                                                                                                                                                                                  [32m│[0m
+[32m│[0m Total files: 10                                                                                                                                                                                                  [32m│[0m
+[32m│[0m Success rate: 100.0%                                                                                                                                                                                             [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m

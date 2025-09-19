@@ -1,0 +1,24 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+session_id,Categorical,object,0,0.00%,9000
+page_url,Categorical,object,0,0.00%,9000
+page_title,Categorical,object,0,0.00%,9000
+page_type,Categorical,object,0,0.00%,9000
+date,Categorical,object,0,0.00%,9000
+hour,Numeric,int64,0,0.00%,9000
+visitor_id,Categorical,object,0,0.00%,9000
+ip_address,Categorical,object,0,0.00%,9000
+user_agent,Categorical,object,0,0.00%,9000
+country,Categorical,object,0,0.00%,9000
+city,Categorical,object,0,0.00%,9000
+device_type,Categorical,object,0,0.00%,9000
+browser,Categorical,object,0,0.00%,9000
+traffic_source,Categorical,object,0,0.00%,9000
+page_views,Numeric,int64,0,0.00%,9000
+session_duration,Numeric,int64,0,0.00%,9000
+bounce_rate,Numeric,float64,0,0.00%,9000
+conversion,Unknown,bool,0,0.00%,9000
+revenue,Numeric,float64,0,0.00%,9000
+is_bot,Unknown,bool,0,0.00%,9000
+referrer,Categorical,object,6276,69.73%,2724
+campaign_id,Categorical,object,7220,80.22%,1780
+keywords,Categorical,object,6326,70.29%,2674

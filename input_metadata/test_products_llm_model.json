@@ -1,0 +1,133 @@
+{
+  "file_info": {
+    "name": "test_products.xlsx",
+    "size_bytes": 5089,
+    "rows": 5,
+    "columns": 4,
+    "separator": "xlsx",
+    "quality_score": 100.0,
+    "processing_timestamp": "2025-09-19T10:27:41.890147"
+  },
+  "data_structure": {
+    "total_columns": 4,
+    "numeric_columns": 2,
+    "categorical_columns": 2,
+    "datetime_columns": 0,
+    "column_names": [
+      "Product",
+      "Price",
+      "Quantity",
+      "Category"
+    ],
+    "column_types": {
+      "Product": "object",
+      "Price": "float64",
+      "Quantity": "int64",
+      "Category": "object"
+    }
+  },
+  "data_quality": {
+    "overall_score": 100.0,
+    "total_nulls": 0,
+    "duplicate_rows": "0",
+    "memory_usage_bytes": "826",
+    "null_percentage": 0.0
+  },
+  "numeric_insights": {
+    "Price": {
+      "distribution": {
+        "mean": 18.1,
+        "median": 18.9,
+        "std": 5.431390245600109,
+        "range": 14.600000000000001,
+        "iqr": 4.600000000000001
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 1.0,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "Quantity": {
+      "distribution": {
+        "mean": 63.0,
+        "median": 60.0,
+        "std": 26.362852652928137,
+        "range": 70.0,
+        "iqr": 25.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 1.0,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    }
+  },
+  "categorical_insights": {
+    "Product": {
+      "distribution": {
+        "unique_count": 5,
+        "most_frequent": "A",
+        "most_frequent_percentage": 20.0,
+        "avg_length": 1.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "Category": {
+      "distribution": {
+        "unique_count": 3,
+        "most_frequent": "Clothing",
+        "most_frequent_percentage": 40.0,
+        "avg_length": 8.6
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.4,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    }
+  },
+  "datetime_insights": {},
+  "processing_recommendations": [],
+  "anomaly_indicators": {
+    "high_null_percentage": false,
+    "many_duplicates": "False",
+    "low_quality_score": "False",
+    "high_outlier_columns": 0
+  },
+  "clustering_potential": {
+    "suitable_for_clustering": true,
+    "numeric_features_available": 2,
+    "categorical_features_available": 2,
+    "recommended_clusters": 2,
+    "dimensionality_concerns": false
+  }
+}

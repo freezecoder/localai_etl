@@ -1,0 +1,13 @@
+Metric,Value
+File Name,website_analytics.csv
+File Size (bytes),2758275
+Rows,9000
+Columns,23
+Separator,"','"
+Data Quality Score,93.56/100
+Memory Usage (bytes),10405854
+Duplicate Rows,0
+Numeric Columns,5
+Categorical Columns,16
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:21:07.123998

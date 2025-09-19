@@ -1,0 +1,11 @@
+Column,Count,Non-Null,Null,Null %,Unique Values,Duplicates,Most Frequent,Most Frequent Count,Most Frequent %,Avg Length,Min Length,Max Length,Empty Strings,Whitespace Only
+station_id,6000,6000,0,0.00%,50,5950,WS_042,150,2.50%,6.00,6,6,0,0
+station_name,6000,6000,0,0.00%,50,5950,Weather Station WS_042,150,2.50%,22.00,22,22,0,0
+date,6000,6000,0,0.00%,731,5269,2024-01-29,21,0.35%,10.00,10,10,0,0
+wind_direction,6000,6000,0,0.00%,8,5992,S,802,13.37%,1.50,1,2,0,0
+weather_condition,6000,6000,0,0.00%,6,5994,Clear,1805,30.08%,5.30,5,6,0,0
+sunrise_time,6000,6000,0,0.00%,5800,200,00:26:06,3,0.05%,8.00,8,8,0,0
+sunset_time,6000,6000,0,0.00%,5789,211,08:06:17,3,0.05%,8.00,8,8,0,0
+recorded_at,6000,6000,0,0.00%,6000,0,2023-09-19 01:00:57.011901,1,0.02%,26.00,26,26,0,0
+data_quality,6000,6000,0,0.00%,3,5997,Good,5095,84.92%,4.00,4,4,0,0
+notes,599,599,5401,90.02%,599,0,A church trial what father everybody.,1,0.17%,35.23,16,49,0,0

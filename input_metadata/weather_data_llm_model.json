@@ -1,0 +1,437 @@
+{
+  "file_info": {
+    "name": "weather_data.csv",
+    "size_bytes": 837696,
+    "rows": 6000,
+    "columns": 18,
+    "separator": ",",
+    "quality_score": 98.0,
+    "processing_timestamp": "2025-09-19T10:18:25.964272"
+  },
+  "data_structure": {
+    "total_columns": 18,
+    "numeric_columns": 8,
+    "categorical_columns": 10,
+    "datetime_columns": 0,
+    "column_names": [
+      "station_id",
+      "station_name",
+      "date",
+      "temperature_c",
+      "temperature_f",
+      "humidity_percent",
+      "pressure_hpa",
+      "wind_speed_kmh",
+      "wind_direction",
+      "precipitation_mm",
+      "visibility_km",
+      "uv_index",
+      "weather_condition",
+      "sunrise_time",
+      "sunset_time",
+      "recorded_at",
+      "data_quality",
+      "notes"
+    ],
+    "column_types": {
+      "station_id": "object",
+      "station_name": "object",
+      "date": "object",
+      "temperature_c": "float64",
+      "temperature_f": "float64",
+      "humidity_percent": "int64",
+      "pressure_hpa": "float64",
+      "wind_speed_kmh": "float64",
+      "wind_direction": "object",
+      "precipitation_mm": "float64",
+      "visibility_km": "float64",
+      "uv_index": "int64",
+      "weather_condition": "object",
+      "sunrise_time": "object",
+      "sunset_time": "object",
+      "recorded_at": "object",
+      "data_quality": "object",
+      "notes": "object"
+    }
+  },
+  "data_quality": {
+    "overall_score": 98.0,
+    "total_nulls": 5401,
+    "duplicate_rows": "0",
+    "memory_usage_bytes": "4234973",
+    "null_percentage": 5.000925925925926
+  },
+  "numeric_insights": {
+    "temperature_c": {
+      "distribution": {
+        "mean": 15.145733333333334,
+        "median": 16.4,
+        "std": 11.429051389543869,
+        "range": 99.6,
+        "iqr": 14.125000000000002
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.086,
+        "outlier_ratio": 0.0095
+      },
+      "characteristics": {
+        "has_negatives": true,
+        "has_zeros": true,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "temperature_f": {
+      "distribution": {
+        "mean": 59.26253333333334,
+        "median": 61.5,
+        "std": 20.572352803350753,
+        "range": 179.3,
+        "iqr": 25.4
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.14416666666666667,
+        "outlier_ratio": 0.0095
+      },
+      "characteristics": {
+        "has_negatives": true,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "humidity_percent": {
+      "distribution": {
+        "mean": 59.434666666666665,
+        "median": 59.0,
+        "std": 23.381071631571746,
+        "range": 80.0,
+        "iqr": 40.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0135,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "pressure_hpa": {
+      "distribution": {
+        "mean": 1009.9598166666667,
+        "median": 1010.1,
+        "std": 17.404130762388608,
+        "range": 60.0,
+        "iqr": 30.200000000000045
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.10016666666666667,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "wind_speed_kmh": {
+      "distribution": {
+        "mean": 24.845933333333335,
+        "median": 24.95,
+        "std": 14.429378525182333,
+        "range": 50.0,
+        "iqr": 24.9
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0835,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "precipitation_mm": {
+      "distribution": {
+        "mean": 7.578633333333334,
+        "median": 0.0,
+        "std": 13.882068965827962,
+        "range": 50.0,
+        "iqr": 9.3
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.08183333333333333,
+        "outlier_ratio": 0.16333333333333333
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": true,
+        "is_high_kurtosis": false
+      }
+    },
+    "visibility_km": {
+      "distribution": {
+        "mean": 10.509033333333335,
+        "median": 10.5,
+        "std": 5.507228582508552,
+        "range": 19.0,
+        "iqr": 9.600000000000001
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.03183333333333333,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "uv_index": {
+      "distribution": {
+        "mean": 5.440833333333333,
+        "median": 5.0,
+        "std": 3.462922360873152,
+        "range": 11.0,
+        "iqr": 6.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.002,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    }
+  },
+  "categorical_insights": {
+    "station_id": {
+      "distribution": {
+        "unique_count": 50,
+        "most_frequent": "WS_042",
+        "most_frequent_percentage": 2.5,
+        "avg_length": 6.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9916666666666667,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "station_name": {
+      "distribution": {
+        "unique_count": 50,
+        "most_frequent": "Weather Station WS_042",
+        "most_frequent_percentage": 2.5,
+        "avg_length": 22.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9916666666666667,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "date": {
+      "distribution": {
+        "unique_count": 731,
+        "most_frequent": "2024-01-29",
+        "most_frequent_percentage": 0.35000000000000003,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.8781666666666667,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "wind_direction": {
+      "distribution": {
+        "unique_count": 8,
+        "most_frequent": "S",
+        "most_frequent_percentage": 13.366666666666665,
+        "avg_length": 1.4956666666666667
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9986666666666667,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "weather_condition": {
+      "distribution": {
+        "unique_count": 6,
+        "most_frequent": "Clear",
+        "most_frequent_percentage": 30.083333333333336,
+        "avg_length": 5.2988333333333335
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.999,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "sunrise_time": {
+      "distribution": {
+        "unique_count": 5800,
+        "most_frequent": "00:26:06",
+        "most_frequent_percentage": 0.05,
+        "avg_length": 8.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.03333333333333333,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "sunset_time": {
+      "distribution": {
+        "unique_count": 5789,
+        "most_frequent": "08:06:17",
+        "most_frequent_percentage": 0.05,
+        "avg_length": 8.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.035166666666666666,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "recorded_at": {
+      "distribution": {
+        "unique_count": 6000,
+        "most_frequent": "2023-09-19 01:00:57.011901",
+        "most_frequent_percentage": 0.016666666666666666,
+        "avg_length": 26.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "data_quality": {
+      "distribution": {
+        "unique_count": 3,
+        "most_frequent": "Good",
+        "most_frequent_percentage": 84.91666666666666,
+        "avg_length": 4.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9995,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": true,
+        "has_whitespace_issues": false
+      }
+    },
+    "notes": {
+      "distribution": {
+        "unique_count": 599,
+        "most_frequent": "A church trial what father everybody.",
+        "most_frequent_percentage": 0.1669449081803005,
+        "avg_length": 35.230383973288816
+      },
+      "data_quality": {
+        "null_percentage": 90.01666666666667,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    }
+  },
+  "datetime_insights": {},
+  "processing_recommendations": [
+    "Column 'precipitation_mm' has high outlier ratio - consider outlier treatment",
+    "Column 'precipitation_mm' is highly skewed - consider transformation",
+    "Column 'data_quality' is dominated by one value - consider if useful for analysis"
+  ],
+  "anomaly_indicators": {
+    "high_null_percentage": false,
+    "many_duplicates": "False",
+    "low_quality_score": "False",
+    "high_outlier_columns": 1
+  },
+  "clustering_potential": {
+    "suitable_for_clustering": true,
+    "numeric_features_available": 8,
+    "categorical_features_available": 10,
+    "recommended_clusters": 8,
+    "dimensionality_concerns": false
+  }
+}

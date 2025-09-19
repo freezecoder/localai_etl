@@ -1,0 +1,13 @@
+Metric,Value
+File Name,weather_data.csv
+File Size (bytes),837696
+Rows,6000
+Columns,18
+Separator,"','"
+Data Quality Score,98.0/100
+Memory Usage (bytes),4234973
+Duplicate Rows,0
+Numeric Columns,8
+Categorical Columns,10
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:18:25.964272

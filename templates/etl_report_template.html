@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETL Pipeline Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #000;
+            background-color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            background: #000;
+            color: white;
+            padding: 40px 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 10px;
+        }
+
+        .header-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+
+        .version {
+            font-weight: bold;
+        }
+
+        .timestamp {
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+
+        .table-of-contents {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            border: 1px solid #000;
+        }
+
+        .table-of-contents h2 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .toc-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .toc-list li {
+            margin-bottom: 8px;
+        }
+
+        .toc-list a {
+            color: #000;
+            text-decoration: none;
+            padding: 8px 12px;
+            display: block;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .toc-list a:hover {
+            background-color: #f0f0f0;
+            text-decoration: underline;
+        }
+
+        .summary-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            border: 1px solid #000;
+        }
+
+        .summary-section h2 {
+            color: #000;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: #f8f9fa;
+            color: #000;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            border: 1px solid #ddd;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .charts-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .charts-section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .chart-container {
+            text-align: center;
+        }
+
+        .chart-container h3 {
+            color: #34495e;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .chart-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .files-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .files-section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .file-section {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
+
+        .file-header {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            color: white;
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .file-header:hover {
+            background: linear-gradient(135deg, #0984e3 0%, #74b9ff 100%);
+        }
+
+        .file-name {
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+
+        .file-stats {
+            display: flex;
+            gap: 20px;
+            font-size: 0.9em;
+        }
+
+        .file-content {
+            padding: 20px;
+            display: none;
+        }
+
+        .file-content.active {
+            display: block;
+        }
+
+        .metadata-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .metadata-table th,
+        .metadata-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .metadata-table th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .metadata-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .quality-badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+
+        .quality-excellent {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .quality-good {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+
+        .quality-poor {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+
+        .transformation-list {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .transformation-list h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .transformation-list ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .transformation-list li {
+            padding: 5px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .transformation-list li:last-child {
+            border-bottom: none;
+        }
+
+        .column-summary-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .column-summary-section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .summary-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .column-tables {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .column-table-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .column-table-section h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .sortable-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .sortable-table th,
+        .sortable-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .sortable-table th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            color: #2c3e50;
+            cursor: pointer;
+            position: relative;
+            user-select: none;
+        }
+
+        .sortable-table th:hover {
+            background-color: #e9ecef;
+        }
+
+        .sortable-table th[data-sortable="true"]:after {
+            content: " ↕";
+            opacity: 0.5;
+            font-size: 0.8em;
+        }
+
+        .sortable-table th[data-sortable="true"].sort-asc:after {
+            content: " ↑";
+            opacity: 1;
+        }
+
+        .sortable-table th[data-sortable="true"].sort-desc:after {
+            content: " ↓";
+            opacity: 1;
+        }
+
+        .sortable-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .sortable-table tr:hover {
+            background-color: #f0f0f0;
+        }
+
+        .metadata-sections {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            border: 1px solid #000;
+        }
+
+        .metadata-sections h2 {
+            color: #000;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .metadata-file-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #fafafa;
+        }
+
+        .metadata-file-section h3 {
+            color: #000;
+            margin-bottom: 20px;
+            font-size: 1.4em;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .metadata-section {
+            margin-bottom: 30px;
+        }
+
+        .metadata-section h4 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .metadata-content {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .column-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .column-tag {
+            background: #000;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        .column-insights {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background: #f9f9f9;
+        }
+
+        .column-insights h5 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .insights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .insight-section {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .insight-section h6 {
+            color: #000;
+            margin-bottom: 10px;
+            font-size: 1em;
+        }
+
+        .insight-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .insight-table td {
+            padding: 5px 10px;
+            border-bottom: 1px solid #eee;
+            font-size: 0.9em;
+        }
+
+        .insight-table td:first-child {
+            font-weight: bold;
+            color: #000;
+        }
+
+        .json-display {
+            background: #f5f5f5;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            overflow-x: auto;
+            white-space: pre-wrap;
+        }
+
+        .collapsible-section {
+            margin-bottom: 20px;
+        }
+
+        .collapsible-header {
+            background: #f8f9fa;
+            color: #000;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            user-select: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .collapsible-header:hover {
+            background: #e9ecef;
+        }
+
+        .toggle-icon {
+            font-size: 0.8em;
+            transition: transform 0.3s ease;
+        }
+
+        .collapsible-content {
+            display: none;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-top: none;
+            border-radius: 0 0 5px 5px;
+            background: white;
+        }
+
+        .collapsible-content.active {
+            display: block;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #000;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            display: none;
+        }
+
+        .back-to-top:hover {
+            background: #333;
+            transform: translateY(-2px);
+        }
+
+        .back-to-top.show {
+            display: block;
+        }
+
+        .chart-tables-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            border: 1px solid #000;
+        }
+
+        .chart-tables-section h2 {
+            color: #000;
+            margin-bottom: 10px;
+            font-size: 1.8em;
+        }
+
+        .section-description {
+            color: #666;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .chart-table-container {
+            margin-bottom: 40px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .chart-table-container h3 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #000;
+            padding-bottom: 8px;
+        }
+
+        .chart-table-container:last-child {
+            margin-bottom: 0;
+        }
+
+        .transformations-summary-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            border: 1px solid #000;
+        }
+
+        .transformations-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .transformation-types-section {
+            margin-bottom: 30px;
+        }
+
+        .transformation-types-section h3 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #000;
+            padding-bottom: 8px;
+        }
+
+        .file-transformations-section h3 {
+            color: #000;
+            margin-bottom: 20px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #000;
+            padding-bottom: 8px;
+        }
+
+        .file-transformation-item {
+            margin-bottom: 25px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .file-transformation-item h4 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .transformations-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .transformation-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 8px 12px;
+            background: white;
+            border-radius: 5px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .transform-type {
+            background: #000;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-weight: bold;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .transform-description {
+            color: #333;
+            font-size: 0.9em;
+            flex: 1;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+
+            .charts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .file-stats {
+                flex-direction: column;
+                gap: 5px;
+            }
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tablesort@5.3.0/dist/tablesort.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>{{ title }}</h1>
+            <p class="subtitle">{{ description }}</p>
+            <div class="header-info">
+                <span class="version">Version {{ version }}</span>
+                <span class="timestamp">Generated: {{ timestamp }}</span>
+            </div>
+        </header>
+
+        <!-- Table of Contents -->
+        <nav class="table-of-contents">
+            <h2>Table of Contents</h2>
+            <ul class="toc-list">
+                <li><a href="#summary">Summary Statistics</a></li>
+                <li><a href="#charts">Visual Analytics</a></li>
+                <li><a href="#chart-tables">Chart Data Tables</a></li>
+                <li><a href="#column-summary">Column Type Summary</a></li>
+                <li><a href="#transformations-summary">Data Transformations Summary</a></li>
+                <li><a href="#metadata-analysis">Detailed Metadata Analysis</a></li>
+                <li><a href="#file-analysis">Detailed File Analysis</a></li>
+            </ul>
+        </nav>
+
+        <div class="summary-section" id="summary">
+            <h2>Summary Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">{{ summary_stats.total_files_processed }}</div>
+                    <div class="stat-label">Files Processed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">{{ summary_stats.total_rows | format_number }}</div>
+                    <div class="stat-label">Total Rows</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">{{ summary_stats.total_columns }}</div>
+                    <div class="stat-label">Total Columns</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">{{ summary_stats.average_quality_score }}%</div>
+                    <div class="stat-label">Avg Quality Score</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">{{ summary_stats.total_anomalies_detected }}</div>
+                    <div class="stat-label">Anomalies Detected</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">{{ summary_stats.total_transformations }}</div>
+                    <div class="stat-label">Transformations Applied</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="charts-section" id="charts">
+            <h2>Overview Charts</h2>
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h3>Data Quality Scores</h3>
+                    <img src="data:image/png;base64,{{ charts.quality_chart }}" alt="Data Quality Chart" class="chart-image">
+                </div>
+                <div class="chart-container">
+                    <h3>File Size Distribution</h3>
+                    <img src="data:image/png;base64,{{ charts.size_chart }}" alt="File Size Chart" class="chart-image">
+                </div>
+                <div class="chart-container">
+                    <h3>Anomaly Detection Results</h3>
+                    <img src="data:image/png;base64,{{ charts.anomaly_chart }}" alt="Anomaly Chart" class="chart-image">
+                </div>
+            </div>
+        </div>
+
+        <!-- Chart Data Tables -->
+        <div class="chart-tables-section" id="chart-tables">
+            <h2>Chart Data Tables</h2>
+            <p class="section-description">Interactive tables showing the data behind the charts above. Click column headers to sort.</p>
+            
+            <!-- Data Quality Scores Table -->
+            <div class="chart-table-container">
+                <h3>Data Quality Scores</h3>
+                <table class="sortable-table" data-sortable>
+                    <thead>
+                        <tr>
+                            <th data-sortable="true">File Name</th>
+                            <th data-sortable="true">Quality Score (%)</th>
+                            <th data-sortable="true">Rows</th>
+                            <th data-sortable="true">Columns</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in chart_data.quality_scores %}
+                        <tr>
+                            <td>{{ item.file_name }}</td>
+                            <td>{{ item.quality_score }}</td>
+                            <td>{{ item.rows | format_number }}</td>
+                            <td>{{ item.columns }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- File Size Distribution Table -->
+            <div class="chart-table-container">
+                <h3>File Size Distribution</h3>
+                <table class="sortable-table" data-sortable>
+                    <thead>
+                        <tr>
+                            <th data-sortable="true">File Name</th>
+                            <th data-sortable="true">Size (KB)</th>
+                            <th data-sortable="true">Size (MB)</th>
+                            <th data-sortable="true">Rows</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in chart_data.file_sizes %}
+                        <tr>
+                            <td>{{ item.file_name }}</td>
+                            <td>{{ item.size_kb | format_number }}</td>
+                            <td>{{ item.size_mb }}</td>
+                            <td>{{ item.rows | format_number }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Anomaly Detection Results Table -->
+            <div class="chart-table-container">
+                <h3>Anomaly Detection Results</h3>
+                <table class="sortable-table" data-sortable>
+                    <thead>
+                        <tr>
+                            <th data-sortable="true">File Name</th>
+                            <th data-sortable="true">Anomaly Count</th>
+                            <th data-sortable="true">Anomaly Percentage (%)</th>
+                            <th data-sortable="true">Total Rows</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in chart_data.anomaly_results %}
+                        <tr>
+                            <td>{{ item.file_name }}</td>
+                            <td>{{ item.anomaly_count | format_number }}</td>
+                            <td>{{ item.anomaly_percentage }}</td>
+                            <td>{{ item.total_rows | format_number }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="column-summary-section" id="column-summary">
+            <div class="collapsible-section">
+                <h2 class="collapsible-header" onclick="toggleCollapsible('column-summary-content')">
+                    Column Type Summary <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="collapsible-content" id="column-summary-content">
+                    <div class="summary-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">{{ column_type_summary.counts.numeric }}</div>
+                            <div class="stat-label">Numeric Columns</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">{{ column_type_summary.counts.categorical }}</div>
+                            <div class="stat-label">Categorical Columns</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">{{ column_type_summary.counts.datetime }}</div>
+                            <div class="stat-label">Datetime Columns</div>
+                        </div>
+                    </div>
+                    
+                    <div class="column-tables">
+                        <div class="column-table-section">
+                            <h3>Numeric Columns</h3>
+                            <table class="sortable-table" data-sortable>
+                                <thead>
+                                    <tr>
+                                        <th data-sortable="true">File</th>
+                                        <th data-sortable="true">Column Name</th>
+                                        <th data-sortable="true">Type</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for col in column_type_summary.details.numeric %}
+                                    <tr>
+                                        <td>{{ col.file }}</td>
+                                        <td>{{ col.column }}</td>
+                                        <td>{{ col.type }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div class="column-table-section">
+                            <h3>Categorical Columns</h3>
+                            <table class="sortable-table" data-sortable>
+                                <thead>
+                                    <tr>
+                                        <th data-sortable="true">File</th>
+                                        <th data-sortable="true">Column Name</th>
+                                        <th data-sortable="true">Type</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for col in column_type_summary.details.categorical %}
+                                    <tr>
+                                        <td>{{ col.file }}</td>
+                                        <td>{{ col.column }}</td>
+                                        <td>{{ col.type }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div class="column-table-section">
+                            <h3>Datetime Columns</h3>
+                            <table class="sortable-table" data-sortable>
+                                <thead>
+                                    <tr>
+                                        <th data-sortable="true">File</th>
+                                        <th data-sortable="true">Column Name</th>
+                                        <th data-sortable="true">Type</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for col in column_type_summary.details.datetime %}
+                                    <tr>
+                                        <td>{{ col.file }}</td>
+                                        <td>{{ col.column }}</td>
+                                        <td>{{ col.type }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Transformations Summary Section -->
+        <div class="transformations-summary-section" id="transformations-summary">
+            <div class="collapsible-section">
+                <h2 class="collapsible-header" onclick="toggleCollapsible('transformations-summary-content')">
+                    Data Transformations Summary <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="collapsible-content" id="transformations-summary-content">
+                    <div class="transformations-overview">
+                        <div class="stat-card">
+                            <div class="stat-number">{{ transformations_summary.total_transformations }}</div>
+                            <div class="stat-label">Total Transformations</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">{{ transformations_summary.transformation_types | length }}</div>
+                            <div class="stat-label">Transformation Types</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Transformation Types Summary -->
+                    <div class="transformation-types-section">
+                        <h3>Transformation Types</h3>
+                        <table class="sortable-table" data-sortable>
+                            <thead>
+                                <tr>
+                                    <th data-sortable="true">Transformation Type</th>
+                                    <th data-sortable="true">Count</th>
+                                    <th data-sortable="true">Percentage</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for transform_type, count in transformations_summary.transformation_types.items() %}
+                                <tr>
+                                    <td>{{ transform_type.replace('_', ' ').title() }}</td>
+                                    <td>{{ count | format_number }}</td>
+                                    <td>{{ ((count / transformations_summary.total_transformations) * 100) | round(1) }}%</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- File Transformations -->
+                    <div class="file-transformations-section">
+                        <h3>Transformations by File</h3>
+                        {% for file_transform in transformations_summary.file_transformations %}
+                        {% if file_transform.count > 0 %}
+                        <div class="file-transformation-item">
+                            <h4>{{ file_transform.file_name }} ({{ file_transform.count }} transformations)</h4>
+                            <div class="transformations-list">
+                                {% for transform in file_transform.transformations %}
+                                <div class="transformation-item">
+                                    <span class="transform-type">{{ transform.type.replace('_', ' ').title() }}</span>
+                                    <span class="transform-description">{{ transform.description }}</span>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="metadata-sections" id="metadata-analysis">
+            <h2>Detailed Metadata Analysis</h2>
+            {% for file_name, sections in metadata_sections.items() %}
+            <div class="metadata-file-section">
+                <h3>{{ file_name.replace('_', ' ').title() }}</h3>
+                {% for section_key, section_data in sections.items() %}
+                <div class="metadata-section">
+                    <h4>{{ section_data.title }}</h4>
+                    <div class="metadata-content">
+                        {% if section_key == 'file_info' %}
+                            <table class="sortable-table" data-sortable>
+                                <thead>
+                                    <tr>
+                                        <th data-sortable="true">Property</th>
+                                        <th data-sortable="true">Value</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for key, value in section_data.data.items() %}
+                                    <tr>
+                                        <td><strong>{{ key.replace('_', ' ').title() }}</strong></td>
+                                        <td>{{ value | format_number }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        {% elif section_key == 'data_structure' %}
+                            <table class="sortable-table" data-sortable>
+                                <thead>
+                                    <tr>
+                                        <th data-sortable="true">Property</th>
+                                        <th data-sortable="true">Value</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for key, value in section_data.data.items() %}
+                                    {% if key != 'column_names' and key != 'column_types' %}
+                                    <tr>
+                                        <td><strong>{{ key.replace('_', ' ').title() }}</strong></td>
+                                        <td>{{ value | format_number }}</td>
+                                    </tr>
+                                    {% endif %}
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                            {% if section_data.data.column_names %}
+                            <h5>Column Names</h5>
+                            <div class="column-list">
+                                {% for col in section_data.data.column_names %}
+                                <span class="column-tag">{{ col }}</span>
+                                {% endfor %}
+                            </div>
+                            {% endif %}
+                        {% elif section_key == 'data_quality' %}
+                            <table class="sortable-table" data-sortable>
+                                <thead>
+                                    <tr>
+                                        <th data-sortable="true">Metric</th>
+                                        <th data-sortable="true">Value</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for key, value in section_data.data.items() %}
+                                    <tr>
+                                        <td><strong>{{ key.replace('_', ' ').title() }}</strong></td>
+                                        <td>{{ value | format_number }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        {% elif section_key == 'numeric_insights' %}
+                            <div class="collapsible-section">
+                                <h5 class="collapsible-header" onclick="toggleCollapsible('numeric_{{ file_name }}')">
+                                    Numeric Column Insights <span class="toggle-icon">▼</span>
+                                </h5>
+                                <div class="collapsible-content" id="numeric_{{ file_name }}">
+                                    {% for column, insights in section_data.data.items() %}
+                                    <div class="column-insights">
+                                        <h6>{{ column.replace('_', ' ').title() }}</h6>
+                                        <div class="insights-grid">
+                                            <div class="insight-section">
+                                                <h7>Distribution</h7>
+                                                <table class="insight-table">
+                                                    {% for stat, value in insights.distribution.items() %}
+                                                    <tr>
+                                                        <td>{{ stat.replace('_', ' ').title() }}</td>
+                                                        <td>{{ value | format_number }}</td>
+                                                    </tr>
+                                                    {% endfor %}
+                                                </table>
+                                            </div>
+                                            <div class="insight-section">
+                                                <h7>Data Quality</h7>
+                                                <table class="insight-table">
+                                                    {% for stat, value in insights.data_quality.items() %}
+                                                    <tr>
+                                                        <td>{{ stat.replace('_', ' ').title() }}</td>
+                                                        <td>{{ value | format_number }}</td>
+                                                    </tr>
+                                                    {% endfor %}
+                                                </table>
+                                            </div>
+                                            <div class="insight-section">
+                                                <h7>Characteristics</h7>
+                                                <table class="insight-table">
+                                                    {% for stat, value in insights.characteristics.items() %}
+                                                    <tr>
+                                                        <td>{{ stat.replace('_', ' ').title() }}</td>
+                                                        <td>{{ value }}</td>
+                                                    </tr>
+                                                    {% endfor %}
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% elif section_key == 'categorical_insights' %}
+                            <div class="collapsible-section">
+                                <h5 class="collapsible-header" onclick="toggleCollapsible('categorical_{{ file_name }}')">
+                                    Categorical Column Insights <span class="toggle-icon">▼</span>
+                                </h5>
+                                <div class="collapsible-content" id="categorical_{{ file_name }}">
+                                    {% for column, insights in section_data.data.items() %}
+                                    <div class="column-insights">
+                                        <h6>{{ column.replace('_', ' ').title() }}</h6>
+                                        <div class="insights-grid">
+                                            <div class="insight-section">
+                                                <h7>Distribution</h7>
+                                                <table class="insight-table">
+                                                    {% for stat, value in insights.distribution.items() %}
+                                                    <tr>
+                                                        <td>{{ stat.replace('_', ' ').title() }}</td>
+                                                        <td>{{ value | format_number }}</td>
+                                                    </tr>
+                                                    {% endfor %}
+                                                </table>
+                                            </div>
+                                            <div class="insight-section">
+                                                <h7>Data Quality</h7>
+                                                <table class="insight-table">
+                                                    {% for stat, value in insights.data_quality.items() %}
+                                                    <tr>
+                                                        <td>{{ stat.replace('_', ' ').title() }}</td>
+                                                        <td>{{ value | format_number }}</td>
+                                                    </tr>
+                                                    {% endfor %}
+                                                </table>
+                                            </div>
+                                            <div class="insight-section">
+                                                <h7>Characteristics</h7>
+                                                <table class="insight-table">
+                                                    {% for stat, value in insights.characteristics.items() %}
+                                                    <tr>
+                                                        <td>{{ stat.replace('_', ' ').title() }}</td>
+                                                        <td>{{ value }}</td>
+                                                    </tr>
+                                                    {% endfor %}
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% else %}
+                            <pre class="json-display">{{ section_data.data | tojson(indent=2) }}</pre>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% endfor %}
+        </div>
+
+        <div class="files-section" id="file-analysis">
+            <h2>Detailed File Analysis</h2>
+            {% for file in files %}
+            <div class="file-section">
+                <div class="file-header" onclick="toggleFileContent('{{ file.file_name }}')">
+                    <div class="file-name">{{ file.file_name }}</div>
+                    <div class="file-stats">
+                        <span>Rows: {{ file.metadata.rows | format_number }}</span>
+                        <span>Columns: {{ file.metadata.columns }}</span>
+                        <span>Size: {{ file.metadata.file_size_kb }} KB</span>
+                        <span class="quality-badge {{ file.quality_badge.class }}">{{ file.quality_badge.text }}</span>
+                    </div>
+                </div>
+                <div class="file-content" id="content_{{ file.file_name }}">
+                    <h3>File Metadata</h3>
+                    <table class="metadata-table sortable-table" data-sortable>
+                        <tr>
+                            <td><strong>File Name</strong></td>
+                            <td>{{ file.metadata.file_name }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>File Size</strong></td>
+                            <td>{{ file.metadata.file_size | format_number }} bytes ({{ file.metadata.file_size_kb }} KB)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Separator</strong></td>
+                            <td>'{{ file.metadata.separator }}'</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Shape</strong></td>
+                            <td>{{ file.metadata.rows | format_number }} rows × {{ file.metadata.columns }} columns</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Data Quality Score</strong></td>
+                            <td>{{ file.metadata.data_quality_score }}/100</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Numeric Columns</strong></td>
+                            <td>{{ file.metadata.numeric_columns_count }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Categorical Columns</strong></td>
+                            <td>{{ file.metadata.categorical_columns_count }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Datetime Columns</strong></td>
+                            <td>{{ file.metadata.datetime_columns_count }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Duplicate Rows</strong></td>
+                            <td>{{ file.metadata.duplicate_rows | format_number }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Memory Usage</strong></td>
+                            <td>{{ file.metadata.memory_usage | format_number }} bytes</td>
+                        </tr>
+                        {% if file.anomaly_info %}
+                        <tr>
+                            <td><strong>Anomalies Detected</strong></td>
+                            <td>{{ file.anomaly_info.total_anomalies }} ({{ file.anomaly_info.anomaly_percentage }}%)</td>
+                        </tr>
+                        {% endif %}
+                        {% if file.clustering_info %}
+                        <tr>
+                            <td><strong>Clustering Results</strong></td>
+                            <td>{{ file.clustering_info.optimal_clusters }} clusters identified</td>
+                        </tr>
+                        {% endif %}
+                    </table>
+                    
+                    {% if file.transformation_log %}
+                    <div class="transformation-list">
+                        <h4>Transformations Applied ({{ file.transformation_log|length }})</h4>
+                        <ul>
+                            {% for transform in file.transformation_log %}
+                            <li>{{ transform }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endif %}
+                    
+                    <h3>Data Quality Analysis</h3>
+                    <p><strong>Analysis:</strong> {{ file.data_quality.analysis }}</p>
+                    <p><strong>Recommendations:</strong> {{ file.data_quality.recommendations }}</p>
+                    
+                    <h3>Column Information</h3>
+                    <table class="metadata-table sortable-table" data-sortable>
+                        <thead>
+                            <tr>
+                                <th>Column</th>
+                                <th>Type</th>
+                                <th>Null Count</th>
+                                <th>Null %</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for column in file.columns_info %}
+                            <tr>
+                                <td><strong>{{ column.name }}</strong></td>
+                                <td>{{ column.type }}</td>
+                                <td>{{ column.null_count | format_number }}</td>
+                                <td>{{ column.null_percentage }}%</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Back to Top Button -->
+        <button id="backToTop" class="back-to-top" onclick="scrollToTop()" title="Back to Top">
+            ↑
+        </button>
+
+        <footer class="footer">
+            <p>Generated by ETL Pipeline Reporter | {{ timestamp }}</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleFileContent(fileName) {
+            const content = document.getElementById('content_' + fileName);
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+            } else {
+                content.classList.add('active');
+            }
+        }
+
+        function toggleCollapsible(id) {
+            const content = document.getElementById(id);
+            const header = content.previousElementSibling;
+            const icon = header.querySelector('.toggle-icon');
+            
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+                icon.textContent = '▼';
+            } else {
+                content.classList.add('active');
+                icon.textContent = '▲';
+            }
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Add smooth scrolling for better UX
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click handlers for better interactivity
+            const fileHeaders = document.querySelectorAll('.file-header');
+            fileHeaders.forEach(header => {
+                header.addEventListener('click', function() {
+                    const fileName = this.querySelector('.file-name').textContent;
+                    toggleFileContent(fileName);
+                });
+            });
+
+            // Add animation to stat cards
+            const statCards = document.querySelectorAll('.stat-card');
+            statCards.forEach((card, index) => {
+                card.style.animationDelay = (index * 0.1) + 's';
+                card.style.animation = 'fadeInUp 0.6s ease forwards';
+            });
+
+            // Initialize sortable tables
+            if (typeof Tablesort !== 'undefined') {
+                const sortableTables = document.querySelectorAll('.sortable-table');
+                sortableTables.forEach(table => {
+                    new Tablesort(table);
+                });
+            }
+
+            // Show/hide back to top button based on scroll position
+            window.addEventListener('scroll', function() {
+                const backToTopButton = document.getElementById('backToTop');
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            });
+        });
+
+        // CSS animation keyframes
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(30px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

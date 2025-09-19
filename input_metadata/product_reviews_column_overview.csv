@@ -1,0 +1,20 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+review_id,Categorical,object,0,0.00%,7000
+product_id,Categorical,object,0,0.00%,7000
+product_name,Categorical,object,0,0.00%,7000
+category,Categorical,object,0,0.00%,7000
+customer_id,Categorical,object,0,0.00%,7000
+customer_name,Categorical,object,0,0.00%,7000
+rating,Numeric,int64,0,0.00%,7000
+title,Categorical,object,0,0.00%,7000
+review_text,Categorical,object,0,0.00%,7000
+review_date,Categorical,object,0,0.00%,7000
+verified_purchase,Unknown,bool,0,0.00%,7000
+helpful_votes,Numeric,int64,0,0.00%,7000
+total_votes,Numeric,int64,0,0.00%,7000
+sentiment,Categorical,object,0,0.00%,7000
+language,Categorical,object,0,0.00%,7000
+is_anonymous,Unknown,bool,0,0.00%,7000
+response_from_seller,Categorical,object,5613,80.19%,1387
+response_date,Categorical,object,5636,80.51%,1364
+tags,Categorical,object,4219,60.27%,2781

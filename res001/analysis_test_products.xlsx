@@ -1,0 +1,326 @@
+{
+  "file_metadata": {
+    "file_name": "test_products.xlsx",
+    "file_size": 5089,
+    "separator": "xlsx",
+    "shape": [
+      5,
+      4
+    ],
+    "columns": [
+      "Product",
+      "Price",
+      "Quantity",
+      "Category"
+    ],
+    "dtypes": {
+      "Product": "object",
+      "Price": "float64",
+      "Quantity": "int64",
+      "Category": "object"
+    },
+    "null_counts": {
+      "Product": 0,
+      "Price": 0,
+      "Quantity": 0,
+      "Category": 0
+    },
+    "sample_data": {
+      "Product": {
+        "0": "A",
+        "1": "B",
+        "2": "C"
+      },
+      "Price": {
+        "0": 10.5,
+        "1": 20.3,
+        "2": 15.7
+      },
+      "Quantity": {
+        "0": 100,
+        "1": 50,
+        "2": 75
+      },
+      "Category": {
+        "0": "Electronics",
+        "1": "Clothing",
+        "2": "Electronics"
+      }
+    },
+    "numeric_columns": [
+      "Price",
+      "Quantity"
+    ],
+    "categorical_columns": [
+      "Product",
+      "Category"
+    ],
+    "datetime_columns": [],
+    "memory_usage": "826",
+    "duplicate_rows": "0",
+    "numeric_statistics": {
+      "Price": {
+        "count": 5,
+        "count_non_null": 5,
+        "count_null": "0",
+        "null_percentage": 0.0,
+        "mean": 18.1,
+        "median": 18.9,
+        "std": 5.431390245600109,
+        "variance": 29.500000000000007,
+        "min": 10.5,
+        "max": 25.1,
+        "range": 14.600000000000001,
+        "q25": 15.7,
+        "q75": 20.3,
+        "iqr": 4.600000000000001,
+        "skewness": -0.25651265624149955,
+        "kurtosis": 0.3226521114622223,
+        "unique_values": 5,
+        "duplicate_values": 0,
+        "zero_values": 0,
+        "negative_values": 0,
+        "positive_values": 5,
+        "outliers_iqr": 0,
+        "outliers_zscore": 0
+      },
+      "Quantity": {
+        "count": 5,
+        "count_non_null": 5,
+        "count_null": "0",
+        "null_percentage": 0.0,
+        "mean": 63.0,
+        "median": 60.0,
+        "std": 26.362852652928137,
+        "variance": 695.0,
+        "min": 30.0,
+        "max": 100.0,
+        "range": 70.0,
+        "q25": 50.0,
+        "q75": 75.0,
+        "iqr": 25.0,
+        "skewness": 0.3233785041531995,
+        "kurtosis": 0.04684022566119772,
+        "unique_values": 5,
+        "duplicate_values": 0,
+        "zero_values": 0,
+        "negative_values": 0,
+        "positive_values": 5,
+        "outliers_iqr": 0,
+        "outliers_zscore": 0
+      }
+    },
+    "categorical_statistics": {
+      "Product": {
+        "count": 5,
+        "count_non_null": 5,
+        "count_null": "0",
+        "null_percentage": 0.0,
+        "unique_values": 5,
+        "duplicate_values": 0,
+        "most_frequent": "A",
+        "most_frequent_count": 1,
+        "most_frequent_percentage": 20.0,
+        "avg_length": 1.0,
+        "min_length": 1,
+        "max_length": 1,
+        "empty_strings": 0,
+        "whitespace_only": 0
+      },
+      "Category": {
+        "count": 5,
+        "count_non_null": 5,
+        "count_null": "0",
+        "null_percentage": 0.0,
+        "unique_values": 3,
+        "duplicate_values": 2,
+        "most_frequent": "Clothing",
+        "most_frequent_count": 2,
+        "most_frequent_percentage": 40.0,
+        "avg_length": 8.6,
+        "min_length": 5,
+        "max_length": 11,
+        "empty_strings": 0,
+        "whitespace_only": 0
+      }
+    },
+    "datetime_statistics": {},
+    "data_quality_score": 100.0,
+    "processing_timestamp": "2025-09-19T10:27:41.890147"
+  },
+  "data_quality_report": {
+    "analysis": "Based on the provided metadata, the dataset has 5 rows and 4 columns with a perfect quality score (100%) and no nulls or duplicates. The numeric columns (Price, Quantity) show a mean of 18.1 and 63.0 respectively with no outliers detected (outlier_ratio = 0.0). The categorical columns (Product, Category) have 5 and 3 unique values respectively, with Product showing high cardinality (5 distinct values). \\",
+    "recommendations": "1. **Normalization for Price and Quantity**: Given the price range (mean=18.1) and quantity (mean=63.0), consider scaling both features to a common range (e.g., 0-1) for downstream analysis. This would improve model interpretability and convergence in machine learning tasks.\\",
+    "transformations_needed": []
+  },
+  "transformation_log": [
+    "Filled missing values in shelf_life_days with median",
+    "Filled missing values in notes with 'Unknown'",
+    "Standardized column names",
+    "Converted current_stock to numeric",
+    "Converted reorder_level to numeric",
+    "Converted max_stock to numeric",
+    "Converted unit_cost to numeric",
+    "Converted selling_price to numeric",
+    "Converted movement_quantity to numeric",
+    "Converted movement_date to datetime",
+    "Converted shelf_life_days to numeric",
+    "Capped 478 outliers in current_stock",
+    "Capped 517 outliers in reorder_level",
+    "Capped 517 outliers in max_stock",
+    "Capped 932 outliers in shelf_life_days",
+    "Filled missing values in customer_id with 'Unknown'",
+    "Filled missing values in notes with 'Unknown'",
+    "Standardized column names",
+    "Converted quantity to numeric",
+    "Converted unit_price to numeric",
+    "Converted total_amount to numeric",
+    "Converted sale_date to datetime",
+    "Converted sale_time to datetime",
+    "Converted discount_percent to numeric",
+    "Capped 258 outliers in quantity",
+    "Capped 54 outliers in unit_price",
+    "Capped 670 outliers in total_amount",
+    "Capped 1391 outliers in discount_percent",
+    "Filled missing values in notes with 'Unknown'",
+    "Standardized column names",
+    "Converted date to datetime",
+    "Converted temperature_c to numeric",
+    "Converted temperature_f to numeric",
+    "Converted humidity_percent to numeric",
+    "Converted pressure_hpa to numeric",
+    "Converted wind_speed_kmh to numeric",
+    "Converted precipitation_mm to numeric",
+    "Converted visibility_km to numeric",
+    "Converted uv_index to numeric",
+    "Converted sunrise_time to datetime",
+    "Converted sunset_time to datetime",
+    "Capped 57 outliers in temperature_c",
+    "Capped 57 outliers in temperature_f",
+    "Capped 980 outliers in precipitation_mm",
+    "Filled missing values in manager_id with 'Unknown'",
+    "Filled missing values in salary with median",
+    "Filled missing values in notes with 'Unknown'",
+    "Standardized column names",
+    "Converted hire_date to datetime",
+    "Converted salary to numeric",
+    "Converted bonus to numeric",
+    "Converted performance_rating to numeric",
+    "Converted years_experience to numeric",
+    "Converted last_review_date to datetime",
+    "Capped 12 outliers in salary",
+    "Capped 324 outliers in bonus",
+    "Capped 105 outliers in performance_rating",
+    "Filled missing values in referrer with 'Unknown'",
+    "Filled missing values in campaign_id with 'Unknown'",
+    "Filled missing values in keywords with 'Unknown'",
+    "Standardized column names",
+    "Converted date to datetime",
+    "Converted hour to numeric",
+    "Converted page_views to numeric",
+    "Converted session_duration to numeric",
+    "Converted bounce_rate to numeric",
+    "Converted revenue to numeric",
+    "Capped 295 outliers in bounce_rate",
+    "Capped 433 outliers in revenue",
+    "Filled missing values in notes with 'Unknown'",
+    "Standardized column names",
+    "Converted age to numeric",
+    "Converted registration_date to datetime",
+    "Converted total_orders to numeric",
+    "Converted total_spent to numeric",
+    "Converted satisfaction_score to numeric",
+    "Capped 323 outliers in total_orders",
+    "Capped 359 outliers in total_spent",
+    "Filled missing values in Missing_Field with 'Unknown'",
+    "Standardized column names",
+    "Converted start_date to datetime",
+    "Filled missing values in amount with median",
+    "Filled missing values in merchant with 'Unknown'",
+    "Filled missing values in notes with 'Unknown'",
+    "Standardized column names",
+    "Converted amount to numeric",
+    "Converted transaction_date to datetime",
+    "Converted posting_date to datetime",
+    "Converted balance_after to numeric",
+    "Filled missing values in response_from_seller with 'Unknown'",
+    "Filled missing values in response_date with 'Unknown'",
+    "Filled missing values in tags with 'Unknown'",
+    "Standardized column names",
+    "Converted rating to numeric",
+    "Converted review_date to datetime",
+    "Converted helpful_votes to numeric",
+    "Converted total_votes to numeric",
+    "Converted sentiment to datetime",
+    "Converted response_date to datetime",
+    "Capped 55 outliers in rating",
+    "Standardized column names"
+  ],
+  "anomaly_report": {
+    "total_anomalies": 1,
+    "anomaly_percentage": 20.0,
+    "anomaly_indices": [
+      0
+    ],
+    "anomaly_data": {
+      "product": {
+        "0": "A"
+      },
+      "price": {
+        "0": 10.5
+      },
+      "quantity": {
+        "0": 100
+      },
+      "category": {
+        "0": "Electronics"
+      }
+    },
+    "numeric_columns_analyzed": [
+      "price",
+      "quantity"
+    ]
+  },
+  "clustering_results": {
+    "optimal_clusters": 3,
+    "cluster_labels": [
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "cluster_analysis": {
+      "cluster_0": {
+        "size": 3,
+        "percentage": 60.0,
+        "mean_values": {
+          "price": 18.3,
+          "quantity": 61.666666666666664
+        }
+      },
+      "cluster_1": {
+        "size": 1,
+        "percentage": 20.0,
+        "mean_values": {
+          "price": 10.5,
+          "quantity": 100.0
+        }
+      },
+      "cluster_2": {
+        "size": 1,
+        "percentage": 20.0,
+        "mean_values": {
+          "price": 25.1,
+          "quantity": 30.0
+        }
+      }
+    },
+    "numeric_columns_used": [
+      "price",
+      "quantity"
+    ],
+    "inertia": 1.0407308051863597
+  },
+  "processing_timestamp": "2025-09-19T10:27:47.351705"
+}

@@ -1,0 +1,15 @@
+Column,Count,Non-Null,Null,Null %,Unique Values,Duplicates,Most Frequent,Most Frequent Count,Most Frequent %,Avg Length,Min Length,Max Length,Empty Strings,Whitespace Only
+transaction_id,4000,4000,0,0.00%,4000,0,TXN_00000001,1,0.03%,12.00,12,12,0,0
+account_id,4000,4000,0,0.00%,974,3026,ACC_000420,12,0.30%,10.00,10,10,0,0
+account_type,4000,4000,0,0.00%,6,3994,Investment,687,17.18%,8.05,4,11,0,0
+account_holder,4000,4000,0,0.00%,3900,100,David Smith,4,0.10%,13.27,7,24,0,0
+transaction_type,4000,4000,0,0.00%,7,3993,Deposit,1429,35.73%,7.86,3,10,0,0
+currency,4000,4000,0,0.00%,4,3996,USD,2783,69.58%,3.00,3,3,0,0
+transaction_date,4000,4000,0,0.00%,386,3614,2024-09-21,21,0.53%,10.00,10,10,0,0
+posting_date,4000,4000,0,0.00%,355,3645,2025-09-18,77,1.93%,10.00,10,10,0,0
+description,4000,4000,0,0.00%,4000,0,A boy purpose wall top third. Recently book mission thought. Color office party think care buy on.,1,0.03%,72.02,13,99,0,0
+merchant,475,475,3525,88.12%,468,7,Anderson Group,2,0.42%,16.17,7,32,0,0
+category,4000,4000,0,0.00%,6,3994,Shopping,842,21.05%,9.29,4,14,0,0
+reference_number,4000,4000,0,0.00%,3991,9,REF_145613,2,0.05%,10.00,10,10,0,0
+status,4000,4000,0,0.00%,3,3997,Completed,3799,94.97%,8.89,6,9,0,0
+notes,606,606,3394,84.85%,606,0,Ability meeting individual a owner else mother.,1,0.17%,41.00,14,59,0,0

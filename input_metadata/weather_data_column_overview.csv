@@ -1,0 +1,19 @@
+Column,Type,Data Type,Null Count,Null %,Non-Null Count
+station_id,Categorical,object,0,0.00%,6000
+station_name,Categorical,object,0,0.00%,6000
+date,Categorical,object,0,0.00%,6000
+temperature_c,Numeric,float64,0,0.00%,6000
+temperature_f,Numeric,float64,0,0.00%,6000
+humidity_percent,Numeric,int64,0,0.00%,6000
+pressure_hpa,Numeric,float64,0,0.00%,6000
+wind_speed_kmh,Numeric,float64,0,0.00%,6000
+wind_direction,Categorical,object,0,0.00%,6000
+precipitation_mm,Numeric,float64,0,0.00%,6000
+visibility_km,Numeric,float64,0,0.00%,6000
+uv_index,Numeric,int64,0,0.00%,6000
+weather_condition,Categorical,object,0,0.00%,6000
+sunrise_time,Categorical,object,0,0.00%,6000
+sunset_time,Categorical,object,0,0.00%,6000
+recorded_at,Categorical,object,0,0.00%,6000
+data_quality,Categorical,object,0,0.00%,6000
+notes,Categorical,object,5401,90.02%,599

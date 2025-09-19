@@ -1,0 +1,15 @@
+Column,Count,Non-Null,Null,Null %,Unique Values,Duplicates,Most Frequent,Most Frequent Count,Most Frequent %,Avg Length,Min Length,Max Length,Empty Strings,Whitespace Only
+employee_id,2000,2000,0,0.00%,2000,0,EMP_000001,1,0.05%,10.00,10,10,0,0
+first_name,2000,2000,0,0.00%,457,1543,Michael,46,2.30%,6.01,3,11,0,0
+last_name,2000,2000,0,0.00%,705,1295,Smith,39,1.95%,6.09,2,11,0,0
+email,2000,2000,0,0.00%,1991,9,lsmith@example.org,3,0.15%,21.89,15,31,0,0
+phone,2000,2000,0,0.00%,2000,0,(203)828-6380,1,0.05%,16.25,10,22,0,0
+department,2000,2000,0,0.00%,7,1993,HR,309,15.45%,8.42,2,16,0,0
+position,2000,2000,0,0.00%,5,1995,Senior,429,21.45%,6.77,6,9,0,0
+manager_id,1602,1602,398,19.90%,200,1402,EMP_000024,17,1.06%,10.00,10,10,0,0
+hire_date,2000,2000,0,0.00%,1521,479,2015-11-13,4,0.20%,10.00,10,10,0,0
+location,2000,2000,0,0.00%,1851,149,Jeremyton,5,0.25%,12.02,7,22,0,0
+education_level,2000,2000,0,0.00%,4,1996,Bachelor,997,49.85%,7.80,3,11,0,0
+skills,2000,2000,0,0.00%,1224,776,"Excel, Communication",17,0.85%,34.87,9,64,0,0
+last_review_date,2000,2000,0,0.00%,363,1637,2025-03-14,13,0.65%,10.00,10,10,0,0
+notes,378,378,1622,81.10%,378,0,Able himself somebody nothing question now less. Image develop good maybe.,1,0.26%,71.08,16,99,0,0

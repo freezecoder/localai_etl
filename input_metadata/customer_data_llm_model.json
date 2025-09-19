@@ -1,0 +1,392 @@
+{
+  "file_info": {
+    "name": "customer_data.csv",
+    "size_bytes": 981441,
+    "rows": 5000,
+    "columns": 17,
+    "separator": ",",
+    "quality_score": 96.58,
+    "processing_timestamp": "2025-09-19T10:21:53.291280"
+  },
+  "data_structure": {
+    "total_columns": 17,
+    "numeric_columns": 4,
+    "categorical_columns": 12,
+    "datetime_columns": 0,
+    "column_names": [
+      "customer_id",
+      "name",
+      "email",
+      "phone",
+      "age",
+      "age_group",
+      "city",
+      "state",
+      "country",
+      "registration_date",
+      "last_login",
+      "total_orders",
+      "total_spent",
+      "is_vip",
+      "preferred_category",
+      "satisfaction_score",
+      "notes"
+    ],
+    "column_types": {
+      "customer_id": "object",
+      "name": "object",
+      "email": "object",
+      "phone": "object",
+      "age": "int64",
+      "age_group": "object",
+      "city": "object",
+      "state": "object",
+      "country": "object",
+      "registration_date": "object",
+      "last_login": "object",
+      "total_orders": "int64",
+      "total_spent": "float64",
+      "is_vip": "bool",
+      "preferred_category": "object",
+      "satisfaction_score": "int64",
+      "notes": "object"
+    }
+  },
+  "data_quality": {
+    "overall_score": 96.58,
+    "total_nulls": 3523,
+    "duplicate_rows": "0",
+    "memory_usage_bytes": "4310513",
+    "null_percentage": 4.144705882352941
+  },
+  "numeric_insights": {
+    "age": {
+      "distribution": {
+        "mean": 49.1476,
+        "median": 49.0,
+        "std": 18.15011017982831,
+        "range": 62.0,
+        "iqr": 31.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0126,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "total_orders": {
+      "distribution": {
+        "mean": 33.0268,
+        "median": 27.0,
+        "std": 33.21709133550614,
+        "range": 200.0,
+        "iqr": 28.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0376,
+        "outlier_ratio": 0.0646
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": true,
+        "is_high_kurtosis": true
+      }
+    },
+    "total_spent": {
+      "distribution": {
+        "mean": 3554.5032980000005,
+        "median": 2735.37,
+        "std": 4105.378249669144,
+        "range": 24862.34,
+        "iqr": 2754.4000000000005
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.9956,
+        "outlier_ratio": 0.0718
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": true,
+        "is_high_kurtosis": true
+      }
+    },
+    "satisfaction_score": {
+      "distribution": {
+        "mean": 3.028,
+        "median": 3.0,
+        "std": 1.414077764192858,
+        "range": 4.0,
+        "iqr": 2.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.001,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    }
+  },
+  "categorical_insights": {
+    "customer_id": {
+      "distribution": {
+        "unique_count": 5000,
+        "most_frequent": "CUST_000001",
+        "most_frequent_percentage": 0.02,
+        "avg_length": 11.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "name": {
+      "distribution": {
+        "unique_count": 4831,
+        "most_frequent": "Michael Smith",
+        "most_frequent_percentage": 0.13999999999999999,
+        "avg_length": 13.2282
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0338,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "email": {
+      "distribution": {
+        "unique_count": 4949,
+        "most_frequent": "fthompson@example.net",
+        "most_frequent_percentage": 0.06,
+        "avg_length": 21.8748
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0102,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "phone": {
+      "distribution": {
+        "unique_count": 5000,
+        "most_frequent": "(200)626-6704x70293",
+        "most_frequent_percentage": 0.02,
+        "avg_length": 16.1104
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "age_group": {
+      "distribution": {
+        "unique_count": 6,
+        "most_frequent": "26-35",
+        "most_frequent_percentage": 26.619999999999997,
+        "avg_length": 4.814
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9988,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "city": {
+      "distribution": {
+        "unique_count": 4323,
+        "most_frequent": "East Michael",
+        "most_frequent_percentage": 0.16,
+        "avg_length": 12.1202
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.1354,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "state": {
+      "distribution": {
+        "unique_count": 50,
+        "most_frequent": "Arizona",
+        "most_frequent_percentage": 2.6,
+        "avg_length": 8.3954
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.99,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "country": {
+      "distribution": {
+        "unique_count": 243,
+        "most_frequent": "Congo",
+        "most_frequent_percentage": 0.9199999999999999,
+        "avg_length": 10.6016
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9514,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "registration_date": {
+      "distribution": {
+        "unique_count": 1701,
+        "most_frequent": "2021-10-06",
+        "most_frequent_percentage": 0.2,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.6598,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "last_login": {
+      "distribution": {
+        "unique_count": 5000,
+        "most_frequent": "2024-09-19 03:59:23.822007",
+        "most_frequent_percentage": 0.02,
+        "avg_length": 26.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "preferred_category": {
+      "distribution": {
+        "unique_count": 6,
+        "most_frequent": "Electronics",
+        "most_frequent_percentage": 24.98,
+        "avg_length": 7.1788
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9988,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "notes": {
+      "distribution": {
+        "unique_count": 1477,
+        "most_frequent": "A season room than image growth. Own economic west prove. With help behind push big design.",
+        "most_frequent_percentage": 0.06770480704129993,
+        "avg_length": 72.33784698713609
+      },
+      "data_quality": {
+        "null_percentage": 70.46,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    }
+  },
+  "datetime_insights": {},
+  "processing_recommendations": [
+    "Column 'total_orders' is highly skewed - consider transformation",
+    "Column 'total_spent' is highly skewed - consider transformation"
+  ],
+  "anomaly_indicators": {
+    "high_null_percentage": false,
+    "many_duplicates": "False",
+    "low_quality_score": "False",
+    "high_outlier_columns": 0
+  },
+  "clustering_potential": {
+    "suitable_for_clustering": true,
+    "numeric_features_available": 4,
+    "categorical_features_available": 12,
+    "recommended_clusters": 8,
+    "dimensionality_concerns": false
+  }
+}

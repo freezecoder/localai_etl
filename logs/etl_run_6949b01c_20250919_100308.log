@@ -1,0 +1,26 @@
+ETL Pipeline Run Log
+Run ID: 6949b01c
+Start Time: 2025-09-19T10:03:08.134674
+End Time: 2025-09-19T10:03:08.142079
+Elapsed Time: 0.01 seconds
+================================================================================
+
+[34m╭─[0m[34m─────────────────────────────────────────────────────────────────────────────────────────────[0m[34m Metadata Processing [0m[34m──────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m [1;34mMetadata-Only Processing Mode[0m                                                                                                                                                                                    [34m│[0m
+[34m│[0m Raw Data: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/raw_csv                                                                                                                                     [34m│[0m
+[34m│[0m Metadata Output: /Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/input_metadata                                                                                                                       [34m│[0m
+[34m│[0m Force Refresh: False                                                                                                                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[32mFound [0m[1;32m1[0m[32m CSV files and [0m[1;32m0[0m[32m XLSX files matching pattern [0m[32m'inventory'[0m[32m in [0m[32m/Users/zayed/Downloads/ai_apps/Fine_Tune_Data/etl_pipeline/[0m[32mraw_csv[0m
+
+[36mProcessing [0m[1;36m1[0m[36m/[0m[1;36m1[0m[36m: inventory_data.csv[0m
+[34mUsing cached metadata for inventory_data.csv[0m
+[32mMetadata tables saved for inventory_data.csv[0m
+[32m✓ Successfully processed inventory_data.csv[0m
+[32m╭─[0m[32m──────────────────────────────────────────────────────────────────────────────────────────────[0m[32m Processing Summary [0m[32m──────────────────────────────────────────────────────────────────────────────────────────────[0m[32m─╮[0m
+[32m│[0m [1;32mMetadata Processing Complete![0m                                                                                                                                                                                    [32m│[0m
+[32m│[0m Files processed: 1                                                                                                                                                                                               [32m│[0m
+[32m│[0m Files failed: 0                                                                                                                                                                                                  [32m│[0m
+[32m│[0m Total files: 1                                                                                                                                                                                                   [32m│[0m
+[32m│[0m Success rate: 100.0%                                                                                                                                                                                             [32m│[0m
+[32m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m

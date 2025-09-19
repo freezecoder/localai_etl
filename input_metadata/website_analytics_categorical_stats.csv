@@ -1,0 +1,17 @@
+Column,Count,Non-Null,Null,Null %,Unique Values,Duplicates,Most Frequent,Most Frequent Count,Most Frequent %,Avg Length,Min Length,Max Length,Empty Strings,Whitespace Only
+session_id,9000,9000,0,0.00%,9000,0,SESS_00000001,1,0.01%,13.00,13,13,0,0
+page_url,9000,9000,0,0.00%,1546,7454,https://example.com/list,277,3.08%,32.19,23,52,0,0
+page_title,9000,9000,0,0.00%,9000,0,A dark about.,1,0.01%,22.93,6,52,0,0
+page_type,9000,9000,0,0.00%,6,8994,Homepage,2671,29.68%,6.93,4,8,0,0
+date,9000,9000,0,0.00%,366,8634,2025-03-29,43,0.48%,10.00,10,10,0,0
+visitor_id,9000,9000,0,0.00%,5953,3047,VIS_008663,7,0.08%,10.00,10,10,0,0
+ip_address,9000,9000,0,0.00%,9000,0,1.102.170.136,1,0.01%,13.23,8,15,0,0
+user_agent,9000,9000,0,0.00%,7532,1468,Mozilla/5.0 (compatible; MSIE 7.0; Windows NT 5.1; Trident/4.0),11,0.12%,93.11,59,147,0,0
+country,9000,9000,0,0.00%,243,8757,Korea,80,0.89%,10.54,4,51,0,0
+city,9000,9000,0,0.00%,6986,2014,New Michael,12,0.13%,12.03,6,24,0,0
+device_type,9000,9000,0,0.00%,3,8997,Desktop,4491,49.90%,6.50,6,7,0,0
+browser,9000,9000,0,0.00%,5,8995,Chrome,5393,59.92%,6.02,4,7,0,0
+traffic_source,9000,9000,0,0.00%,5,8995,Search,3159,35.10%,6.11,5,8,0,0
+referrer,2724,2724,6276,69.73%,2388,336,https://rodriguez.com/,7,0.26%,22.94,15,36,0,0
+campaign_id,1780,1780,7220,80.22%,100,1680,CAMP_006,30,1.69%,8.00,8,8,0,0
+keywords,2674,2674,6326,70.29%,2674,0,"Congress, lead, social",1,0.04%,20.60,9,34,0,0

@@ -1,0 +1,436 @@
+{
+  "file_info": {
+    "name": "employee_data.csv",
+    "size_bytes": 432175,
+    "rows": 2000,
+    "columns": 20,
+    "separator": ",",
+    "quality_score": 94.96,
+    "processing_timestamp": "2025-09-19T10:18:58.527873"
+  },
+  "data_structure": {
+    "total_columns": 20,
+    "numeric_columns": 4,
+    "categorical_columns": 14,
+    "datetime_columns": 0,
+    "column_names": [
+      "employee_id",
+      "first_name",
+      "last_name",
+      "email",
+      "phone",
+      "department",
+      "position",
+      "manager_id",
+      "hire_date",
+      "salary",
+      "bonus",
+      "location",
+      "work_remote",
+      "performance_rating",
+      "years_experience",
+      "education_level",
+      "skills",
+      "is_active",
+      "last_review_date",
+      "notes"
+    ],
+    "column_types": {
+      "employee_id": "object",
+      "first_name": "object",
+      "last_name": "object",
+      "email": "object",
+      "phone": "object",
+      "department": "object",
+      "position": "object",
+      "manager_id": "object",
+      "hire_date": "object",
+      "salary": "float64",
+      "bonus": "float64",
+      "location": "object",
+      "work_remote": "bool",
+      "performance_rating": "int64",
+      "years_experience": "int64",
+      "education_level": "object",
+      "skills": "object",
+      "is_active": "bool",
+      "last_review_date": "object",
+      "notes": "object"
+    }
+  },
+  "data_quality": {
+    "overall_score": 94.96,
+    "total_nulls": 2039,
+    "duplicate_rows": "0",
+    "memory_usage_bytes": "1956774",
+    "null_percentage": 5.0975
+  },
+  "numeric_insights": {
+    "salary": {
+      "distribution": {
+        "mean": 54917.0777385159,
+        "median": 48747.0,
+        "std": 26983.34018099401,
+        "range": 129609.0,
+        "iqr": 41578.0
+      },
+      "data_quality": {
+        "null_percentage": 0.95,
+        "unique_ratio": 0.9853609288238263,
+        "outlier_ratio": 0.006057546693589096
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "bonus": {
+      "distribution": {
+        "mean": 1464.52992,
+        "median": 0.0,
+        "std": 2728.3758512664003,
+        "range": 9984.57,
+        "iqr": 1746.955
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.301,
+        "outlier_ratio": 0.162
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": true,
+        "is_high_kurtosis": false
+      }
+    },
+    "performance_rating": {
+      "distribution": {
+        "mean": 3.24,
+        "median": 3.0,
+        "std": 0.99593973109522,
+        "range": 4.0,
+        "iqr": 1.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0025,
+        "outlier_ratio": 0.0525
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": false,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    },
+    "years_experience": {
+      "distribution": {
+        "mean": 10.04,
+        "median": 10.0,
+        "std": 6.093025724649521,
+        "range": 20.0,
+        "iqr": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "unique_ratio": 0.0105,
+        "outlier_ratio": 0.0
+      },
+      "characteristics": {
+        "has_negatives": false,
+        "has_zeros": true,
+        "is_skewed": false,
+        "is_high_kurtosis": false
+      }
+    }
+  },
+  "categorical_insights": {
+    "employee_id": {
+      "distribution": {
+        "unique_count": 2000,
+        "most_frequent": "EMP_000001",
+        "most_frequent_percentage": 0.05,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "first_name": {
+      "distribution": {
+        "unique_count": 457,
+        "most_frequent": "Michael",
+        "most_frequent_percentage": 2.3,
+        "avg_length": 6.012
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.7715,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "last_name": {
+      "distribution": {
+        "unique_count": 705,
+        "most_frequent": "Smith",
+        "most_frequent_percentage": 1.95,
+        "avg_length": 6.09
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.6475,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "email": {
+      "distribution": {
+        "unique_count": 1991,
+        "most_frequent": "lsmith@example.org",
+        "most_frequent_percentage": 0.15,
+        "avg_length": 21.8935
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0045,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "phone": {
+      "distribution": {
+        "unique_count": 2000,
+        "most_frequent": "(203)828-6380",
+        "most_frequent_percentage": 0.05,
+        "avg_length": 16.247
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "department": {
+      "distribution": {
+        "unique_count": 7,
+        "most_frequent": "HR",
+        "most_frequent_percentage": 15.45,
+        "avg_length": 8.422
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9965,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "position": {
+      "distribution": {
+        "unique_count": 5,
+        "most_frequent": "Senior",
+        "most_frequent_percentage": 21.45,
+        "avg_length": 6.773
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.9975,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "manager_id": {
+      "distribution": {
+        "unique_count": 200,
+        "most_frequent": "EMP_000024",
+        "most_frequent_percentage": 1.0611735330836454,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 19.900000000000002,
+        "duplicate_ratio": 0.8751560549313359,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "hire_date": {
+      "distribution": {
+        "unique_count": 1521,
+        "most_frequent": "2015-11-13",
+        "most_frequent_percentage": 0.2,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.2395,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "location": {
+      "distribution": {
+        "unique_count": 1851,
+        "most_frequent": "Jeremyton",
+        "most_frequent_percentage": 0.25,
+        "avg_length": 12.0205
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.0745,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": true,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "education_level": {
+      "distribution": {
+        "unique_count": 4,
+        "most_frequent": "Bachelor",
+        "most_frequent_percentage": 49.85,
+        "avg_length": 7.798
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.998,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": true,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "skills": {
+      "distribution": {
+        "unique_count": 1224,
+        "most_frequent": "Excel, Communication",
+        "most_frequent_percentage": 0.8500000000000001,
+        "avg_length": 34.8735
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.388,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "last_review_date": {
+      "distribution": {
+        "unique_count": 363,
+        "most_frequent": "2025-03-14",
+        "most_frequent_percentage": 0.65,
+        "avg_length": 10.0
+      },
+      "data_quality": {
+        "null_percentage": 0.0,
+        "duplicate_ratio": 0.8185,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    },
+    "notes": {
+      "distribution": {
+        "unique_count": 378,
+        "most_frequent": "Able himself somebody nothing question now less. Image develop good maybe.",
+        "most_frequent_percentage": 0.26455026455026454,
+        "avg_length": 71.07671957671958
+      },
+      "data_quality": {
+        "null_percentage": 81.10000000000001,
+        "duplicate_ratio": 0.0,
+        "empty_string_ratio": 0.0
+      },
+      "characteristics": {
+        "is_high_cardinality": false,
+        "is_low_cardinality": false,
+        "is_dominated": false,
+        "has_whitespace_issues": false
+      }
+    }
+  },
+  "datetime_insights": {},
+  "processing_recommendations": [
+    "Column 'bonus' has high outlier ratio - consider outlier treatment",
+    "Column 'bonus' is highly skewed - consider transformation"
+  ],
+  "anomaly_indicators": {
+    "high_null_percentage": false,
+    "many_duplicates": "False",
+    "low_quality_score": "False",
+    "high_outlier_columns": 1
+  },
+  "clustering_potential": {
+    "suitable_for_clustering": true,
+    "numeric_features_available": 4,
+    "categorical_features_available": 14,
+    "recommended_clusters": 8,
+    "dimensionality_concerns": false
+  }
+}

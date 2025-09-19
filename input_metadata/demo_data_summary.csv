@@ -1,0 +1,13 @@
+Metric,Value
+File Name,demo_data.csv
+File Size (bytes),6451
+Rows,100
+Columns,8
+Separator,"','"
+Data Quality Score,95.45/100
+Memory Usage (bytes),34096
+Duplicate Rows,0
+Numeric Columns,3
+Categorical Columns,5
+Datetime Columns,0
+Processing Timestamp,2025-09-19T10:22:28.374197
