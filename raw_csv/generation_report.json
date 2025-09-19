@@ -1,0 +1,50 @@
+{
+  "generation_date": "2025-09-19T06:36:44.803138",
+  "total_files": 7,
+  "total_rows": 40000,
+  "total_size_mb": 11.032691955566406,
+  "files": [
+    {
+      "filename": "customer_data.csv",
+      "rows": 5000,
+      "columns": 17,
+      "size_mb": 0.9359750747680664
+    },
+    {
+      "filename": "sales_data.csv",
+      "rows": 8000,
+      "columns": 17,
+      "size_mb": 1.3061151504516602
+    },
+    {
+      "filename": "inventory_data.csv",
+      "rows": 3000,
+      "columns": 19,
+      "size_mb": 0.47934722900390625
+    },
+    {
+      "filename": "weather_data.csv",
+      "rows": 6000,
+      "columns": 18,
+      "size_mb": 0.79888916015625
+    },
+    {
+      "filename": "employee_data.csv",
+      "rows": 2000,
+      "columns": 20,
+      "size_mb": 0.4121541976928711
+    },
+    {
+      "filename": "product_reviews.csv",
+      "rows": 7000,
+      "columns": 19,
+      "size_mb": 4.469715118408203
+    },
+    {
+      "filename": "website_analytics.csv",
+      "rows": 9000,
+      "columns": 23,
+      "size_mb": 2.630496025085449
+    }
+  ]
+}
